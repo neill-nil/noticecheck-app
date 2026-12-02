@@ -1,7 +1,14 @@
-# NoticeCheck web app. Session 1: API only; the React build stage is added in session 2.
-FROM python:3.12-slim
+# Stage 1: build the React app into static files. Node exists only in this stage.
+FROM node:22-slim AS frontend
+WORKDIR /app
+COPY frontend/package.json frontend/package-lock.json ./
+RUN npm ci
+COPY frontend/ .
+RUN npm run build
 
-ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
+# Stage 2: the runtime image. Python + the API + the built files; no Node, no source maps, no dev tools.
+FROM python:3.12-slim
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 NC_STATIC_DIR=/srv/static
 WORKDIR /srv
 
 # Dependencies first: this layer is cached and only rebuilt when requirements.txt changes.
@@ -9,6 +16,7 @@ COPY backend/requirements.txt .
 RUN pip install -r requirements.txt
 
 COPY backend/ .
+COPY --from=frontend /app/dist /srv/static
 RUN useradd --create-home app
 USER app
 

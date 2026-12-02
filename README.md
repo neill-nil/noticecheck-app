@@ -10,20 +10,31 @@ The checking engine is the research system from
 team Bleed Tokens), wrapped as a web service.
 
 ## Run locally
+Two terminals:
 ```
+# 1. API (http://localhost:8080, docs at /docs)
 cd backend
 uv venv .venv && uv pip install --python .venv -r requirements.txt -r requirements-dev.txt
 cp ../.env.example ../.env          # then add GEMINI_API_KEY
 .venv/bin/uvicorn app.main:app --reload --port 8080
+
+# 2. Website with hot reload (http://localhost:5173; /api is forwarded to the API)
+cd frontend
+npm install
+npm run dev
 ```
-Open http://localhost:8080/docs to try the API. Tests (offline, fake model): `.venv/bin/python -m pytest -q tests`
+Tests (offline, fake model): `cd backend && .venv/bin/python -m pytest -q tests`
+
+Production-like, one container: `docker build -t noticecheck . && docker run --env-file .env -p 8080:8080 noticecheck`,
+then open http://localhost:8080.
 
 ## Layout
 | Path | What |
 |---|---|
 | `backend/engine/` | The research pipeline (plan → rule/model checks → verifier → hand-off) and its tools |
 | `backend/app/` | FastAPI app: settings, request/response models, endpoints, live progress (SSE) |
-| `backend/data/` | Statute corpus, case-law paragraphs, record schema, demo cases |
+| `backend/data/` | Statute corpus, case-law paragraphs, record schema, demo cases, synthetic sample proceedings |
+| `frontend/` | React + TypeScript site (Vite, Tailwind): new check, live progress, report, court-case gallery |
 | `Dockerfile` | Container image for Cloud Run |
 
 ## Data

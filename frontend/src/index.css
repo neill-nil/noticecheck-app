@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Design tokens: a printed legal document. Paper, ink, thin rules, one accent per verdict. */
+@theme {
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --color-paper: #faf8f3;
+  --color-sheet: #ffffff;
+  --color-ink: #1c1b19;
+  --color-muted: #6b675f;
+  --color-rule: #e3ded3;
+  --color-defect: #8b2c2c;
+  --color-defect-soft: #f6e9e7;
+  --color-contested: #8a5a0b;
+  --color-contested-soft: #f7efdf;
+  --color-unclear: #555e6b;
+  --color-unclear-soft: #edeff2;
+  --color-ok: #2f6b4f;
+  --color-ok-soft: #e7f1ec;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+.label {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  font-weight: 600;
+}
+
+.field {
+  @apply w-full rounded border border-rule bg-sheet px-2.5 py-1.5 text-sm outline-none focus:border-ink;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 rounded bg-ink px-4 py-2 text-sm font-medium text-paper hover:bg-black disabled:opacity-40;
+}
+
+.btn-quiet {
+  @apply inline-flex items-center gap-2 rounded border border-rule bg-sheet px-4 py-2 text-sm font-medium hover:border-ink disabled:opacity-40;
+}

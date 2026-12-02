@@ -4,6 +4,8 @@
   GET  /api/meta                which model the checks run on
   GET  /api/demo                the demo gallery: High Court cases with the court's findings
   GET  /api/demo/{id}           one demo case: inputs, court findings and a recorded run
+  GET  /api/samples             synthetic sample proceedings to try the app with
+  POST /api/extract             PDFs or pasted text -> a draft facts record for the user to confirm
   POST /api/check               run a check and return the report (JSON)
   POST /api/check/stream        run a check and stream each pipeline step as it happens (Server-Sent Events)
 
@@ -12,14 +14,18 @@ Interactive docs (generated from the code): /docs
 import asyncio
 import json
 import logging
+import os
 import uuid
 from contextlib import asynccontextmanager
 from datetime import date
+from pathlib import Path
 
-from fastapi import Depends, FastAPI, HTTPException
+from fastapi import Depends, FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import StreamingResponse
+from fastapi.responses import FileResponse, StreamingResponse
+from fastapi.staticfiles import StaticFiles
 
+from app import extract as extractor
 from app.schemas import DATA, CheckRequest, CheckResult
 from app.settings import Settings, get_settings
 from engine.common.llm import BACKENDS
@@ -27,6 +33,13 @@ from engine.noticecheck.pipeline import run_case
 
 log = logging.getLogger("noticecheck")
 DEMO = {c["id"]: c for c in json.loads((DATA / "demo_cases.json").read_text(encoding="utf-8"))}
+SAMPLES = [
+    {"id": "notice_only", "title": "Notice just received", "stage": "notice_only",
+     "text": (DATA / "samples" / "notice_only.txt").read_text(encoding="utf-8")},
+    {"id": "full_set", "title": "Notice, reply and demand order", "stage": "full_record",
+     "text": (DATA / "samples" / "full_set.txt").read_text(encoding="utf-8")},
+]
+MAX_FILES, MAX_FILE_BYTES = 6, 5 * 1024 * 1024
 
 
 @asynccontextmanager
@@ -86,6 +99,49 @@ def demo_case(case_id: str):
     return DEMO[case_id]
 
 
+@app.get("/api/samples")
+def samples():
+    return SAMPLES
+
+
+@app.post("/api/extract")
+def extract(files: list[UploadFile] = File(default=[]), text: str = Form(""),
+            settings: Settings = Depends(get_settings)):
+    """Multipart form: up to 6 PDF or .txt files and/or pasted text."""
+    if len(files) > MAX_FILES:
+        raise HTTPException(400, f"At most {MAX_FILES} files at a time.")
+    docs = []
+    for f in files:
+        data = f.file.read(MAX_FILE_BYTES + 1)
+        if len(data) > MAX_FILE_BYTES:
+            raise HTTPException(400, f"{f.filename}: larger than 5 MB.")
+        name = f.filename or "document"
+        if name.lower().endswith(".pdf") or data[:5] == b"%PDF-":
+            try:
+                body = extractor.pdf_text(data)
+            except Exception:
+                raise HTTPException(400, f"{name}: could not read this PDF.") from None
+            if len(body.strip()) < 50:
+                raise HTTPException(400, f"{name}: no text found. It is probably a scanned image; "
+                                         "paste the text instead.")
+        elif name.lower().endswith(".txt"):
+            body = data.decode("utf-8", errors="replace")
+        else:
+            raise HTTPException(400, f"{name}: only PDF and .txt files are accepted.")
+        docs.append((name, body))
+    if text.strip():
+        docs.append(("pasted text", text))
+    if not docs:
+        raise HTTPException(400, "Upload a document or paste its text.")
+    try:
+        return extractor.extract(docs, settings.nc_backend, settings.nc_model or None)
+    except ValueError as e:
+        raise HTTPException(400, str(e)) from None
+    except Exception:
+        log.exception("extraction failed")
+        raise HTTPException(502, "Reading the documents failed; please try again shortly.") from None
+
+
 @app.post("/api/check", response_model=CheckResult)
 def check(req: CheckRequest, settings: Settings = Depends(get_settings)):
     # A plain `def` endpoint: FastAPI runs it in a worker thread, so the slow model calls inside
@@ -127,3 +183,19 @@ async def check_stream(req: CheckRequest, settings: Settings = Depends(get_setti
 
     return StreamingResponse(events(), media_type="text/event-stream",
                              headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
+
+
+# The built React app (frontend/dist, or /srv/static in the container). Every path that is not an API route
+# or a real file gets index.html, so the browser-side router can handle URLs like /demo/<id> on reload.
+STATIC = Path(os.environ.get("NC_STATIC_DIR", Path(__file__).resolve().parents[2] / "frontend" / "dist")).resolve()
+if (STATIC / "index.html").is_file():
+    app.mount("/assets", StaticFiles(directory=STATIC / "assets"), name="assets")
+
+    @app.get("/{path:path}", include_in_schema=False)
+    def spa(path: str):
+        if path.startswith("api/"):
+            raise HTTPException(404, "no such API route")
+        file = (STATIC / path).resolve()
+        if path and file.is_file() and STATIC in file.parents:  # no escaping the folder with ../
+            return FileResponse(file)
+        return FileResponse(STATIC / "index.html")

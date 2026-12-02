@@ -59,3 +59,16 @@ def test_stream_sends_steps_then_result(client):
     with client.stream("POST", "/api/check/stream", json=demo_request()) as res:
         kinds = [line.split(": ", 1)[1] for line in res.iter_lines() if line.startswith("event: ")]
     assert kinds[0] == "step" and kinds[-1] == "result" and set(kinds) == {"step", "result"}
+
+
+def test_extract_needs_a_document(client):
+    assert client.post("/api/extract", data={"text": "  "}).status_code == 400
+
+
+def test_extract_rejects_other_file_types(client):
+    res = client.post("/api/extract", files={"files": ("notice.docx", b"PK\x03\x04", "application/octet-stream")})
+    assert res.status_code == 400 and "only PDF" in res.json()["detail"]
+
+
+def test_samples_are_served(client):
+    assert {s["id"] for s in client.get("/api/samples").json()} == {"notice_only", "full_set"}
