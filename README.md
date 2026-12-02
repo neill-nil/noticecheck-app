@@ -1,0 +1,32 @@
+# NoticeCheck app
+
+A web app that checks the **procedure** of an Indian GST demand proceeding (show cause notice → reply →
+personal hearing → demand order under sections 73/74 of the CGST Act). For each of 13 procedural defects it
+answers *defect*, *no defect*, *contested* or *can't tell*, cites the section, quotes the record, and says
+whether a professional should take over. It never decides whether tax is owed. **Not legal advice.**
+
+The checking engine is the research system from
+[gst-scn-compliance-audit](https://github.com/neill-nil/gst-scn-compliance-audit) (LMA Group Project 2026,
+team Bleed Tokens), wrapped as a web service.
+
+## Run locally
+```
+cd backend
+uv venv .venv && uv pip install --python .venv -r requirements.txt -r requirements-dev.txt
+cp ../.env.example ../.env          # then add GEMINI_API_KEY
+.venv/bin/uvicorn app.main:app --reload --port 8080
+```
+Open http://localhost:8080/docs to try the API. Tests (offline, fake model): `.venv/bin/python -m pytest -q tests`
+
+## Layout
+| Path | What |
+|---|---|
+| `backend/engine/` | The research pipeline (plan → rule/model checks → verifier → hand-off) and its tools |
+| `backend/app/` | FastAPI app: settings, request/response models, endpoints, live progress (SSE) |
+| `backend/data/` | Statute corpus, case-law paragraphs, record schema, demo cases |
+| `Dockerfile` | Container image for Cloud Run |
+
+## Data
+Case-law paragraphs and demo cases come from Indian High Court judgments published in the eCourts dataset
+on AWS Open Data (CC-BY-4.0). Statute text is from the CGST Act, CGST Rules and CBIC notifications (see
+`backend/data/corpus/SOURCES.md`). Evaluation cases are excluded from the case-law search.

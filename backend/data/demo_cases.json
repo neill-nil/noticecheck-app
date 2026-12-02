@@ -1,0 +1,3995 @@
+[
+ {
+  "id": "GAHC010160832025",
+  "court": "Gauhati",
+  "case_no": "WP(C)/4159/2025",
+  "decision_date": "2025-07-30",
+  "inputs": {
+   "full_record": {
+    "cnr": "GAHC010160832025",
+    "view": "full_record",
+    "as_of_date": "2023-12-29",
+    "record": {
+     "cnr": "GAHC010160832025",
+     "schema_version": "0.1",
+     "court": "Gauhati",
+     "case_no": "WP(C)/4159/2025",
+     "decision_date": "2025-07-30",
+     "document_contents": [
+      {
+       "type": "order_reasoning",
+       "quote": "Subsequent thereto, an order was passed on 28.12.2023 in GST DRC- 07 and the reason assigned is that the assessee failed to make payment within 30 days of issue of notice.",
+       "para": 3
+      }
+     ],
+     "events": [
+      {
+       "date": "2023-09-28",
+       "type": "scn_issued",
+       "quote": "The petitioner was issued a Summary of Show Cause dated 28.09.2023 in GST DRC-01 for the tax period from July 2017- March 2018 along with an attachment as regards the determination of tax.",
+       "para": 3
+      },
+      {
+       "date": null,
+       "type": "reply_not_filed",
+       "quote": "It is the case of the petitioner that as there was no proper Show Cause Notice attached to the Summary of the Show Cause Notice dated 28.09.2023 in the portal, the petitioner did not submit any reply.",
+       "para": 3
+      },
+      {
+       "date": "2023-12-28",
+       "type": "order_passed",
+       "quote": "Subsequent thereto, an order was passed on 28.12.2023 in GST DRC- 07 and the reason assigned is that the assessee failed to make payment within 30 days of issue of notice.",
+       "para": 3
+      }
+     ],
+     "financial_years": {
+      "value": [
+       "2017-18"
+      ],
+      "quote": "The petitioner was issued a Summary of Show Cause dated 28.09.2023 in GST DRC-01 for the tax period from July 2017- March 2018 along with an attachment as regards the determination of tax.",
+      "para": 3
+     },
+     "notices": [
+      {
+       "date": {
+        "value": "2023-09-28",
+        "quote": "The petitioner was issued a Summary of Show Cause dated 28.09.2023 in GST DRC-01 for the tax period from July 2017- March 2018 along with an attachment as regards the determination of tax.",
+        "para": 3
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": false,
+        "quote": "By referring to the Summary of the Show Cause Notice issued in GST DRC-01, he has submitted that there is no mention whatsoever about the date of hearing and the Column had been left blank.",
+        "para": 6
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": "portal_unspecified",
+        "quote": "It is the case of the petitioner that as there was no proper Show Cause Notice attached to the Summary of the Show Cause Notice dated 28.09.2023 in the portal, the petitioner did not submit any reply.",
+        "para": 3
+       },
+       "signed": {
+        "value": false,
+        "quote": "It is contended that the attachment as well as the Summary of the Order uploaded in GST DRC-01 and GST DRC-07 were not authenticated by any signature of the Proper Officer.",
+        "para": 3
+       },
+       "summary_only": {
+        "value": true,
+        "quote": "The learned counsel, however, fairly submitted that there is no separate Show Cause Notice apart from the determination of tax enclosed to the Summary of the Show Cause Notice.",
+        "para": 7
+       }
+      }
+     ],
+     "order": {
+      "date": {
+       "value": "2023-12-28",
+       "quote": "Subsequent thereto, an order was passed on 28.12.2023 in GST DRC- 07 and the reason assigned is that the assessee failed to make payment within 30 days of issue of notice.",
+       "para": 3
+      },
+      "signed": {
+       "value": false,
+       "quote": "It is contended that the attachment as well as the Summary of the Order uploaded in GST DRC-01 and GST DRC-07 were not authenticated by any signature of the Proper Officer.",
+       "para": 3
+      },
+      "service_mode": {
+       "value": "portal_unspecified",
+       "quote": "Subsequent thereto, an order was passed on 28.12.2023 in GST DRC- 07 and the reason assigned is that the assessee failed to make payment within 30 days of issue of notice.",
+       "para": 3
+      }
+     },
+     "provision": {
+      "value": "73",
+      "quote": "Notably, all the SCN summaries were issued under Section 73.",
+      "para": 9
+     }
+    }
+   },
+   "notice_only": {
+    "cnr": "GAHC010160832025",
+    "view": "notice_only",
+    "as_of_date": "2023-09-29",
+    "record": {
+     "cnr": "GAHC010160832025",
+     "schema_version": "0.1",
+     "court": "Gauhati",
+     "case_no": "WP(C)/4159/2025",
+     "decision_date": "2025-07-30",
+     "financial_years": {
+      "value": [
+       "2017-18"
+      ],
+      "quote": "The petitioner was issued a Summary of Show Cause dated 28.09.2023 in GST DRC-01 for the tax period from July 2017- March 2018 along with an attachment as regards the determination of tax.",
+      "para": 3
+     },
+     "notices": [
+      {
+       "date": {
+        "value": "2023-09-28",
+        "quote": "The petitioner was issued a Summary of Show Cause dated 28.09.2023 in GST DRC-01 for the tax period from July 2017- March 2018 along with an attachment as regards the determination of tax.",
+        "para": 3
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": false,
+        "quote": "By referring to the Summary of the Show Cause Notice issued in GST DRC-01, he has submitted that there is no mention whatsoever about the date of hearing and the Column had been left blank.",
+        "para": 6
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": "portal_unspecified",
+        "quote": "It is the case of the petitioner that as there was no proper Show Cause Notice attached to the Summary of the Show Cause Notice dated 28.09.2023 in the portal, the petitioner did not submit any reply.",
+        "para": 3
+       },
+       "signed": {
+        "value": false,
+        "quote": "It is contended that the attachment as well as the Summary of the Order uploaded in GST DRC-01 and GST DRC-07 were not authenticated by any signature of the Proper Officer.",
+        "para": 3
+       },
+       "summary_only": {
+        "value": true,
+        "quote": "The learned counsel, however, fairly submitted that there is no separate Show Cause Notice apart from the determination of tax enclosed to the Summary of the Show Cause Notice.",
+        "para": 7
+       }
+      }
+     ],
+     "provision": {
+      "value": "73",
+      "quote": "Notably, all the SCN summaries were issued under Section 73.",
+      "para": 9
+     }
+    }
+   }
+  },
+  "court_findings": [
+   {
+    "type": "summary_only",
+    "finding": "defect_found",
+    "quote": "Thus, the impugned orders, having been passed without a proper SCN, are in violation of Section 73 and Rule 142(1)(a).",
+    "para": 14
+   },
+   {
+    "type": "signature",
+    "finding": "defect_found",
+    "quote": "Therefore, unless these documents are duly authenticated by the Proper Officer, they fail to meet the statutory requirements and are rendered invalid and unenforceable.",
+    "para": 19
+   },
+   {
+    "type": "hearing_75_4",
+    "finding": "defect_found",
+    "quote": "Accordingly, the Court held that non-compliance with Section 75(4) in the present case violates both statutory requirements and principles of natural justice, thereby vitiating the impugned order.",
+    "para": 22
+   }
+  ],
+  "outcome": {
+   "disposition": "allowed",
+   "remanded": false,
+   "quote": "Writ petition accordingly stands allowed in the manner indicated above.",
+   "para": 29
+  },
+  "recorded_run": {
+   "system": "NoticeCheck + gemini-3.5-flash-lite (research run nc_gemini_s1)",
+   "output": {
+    "cnr": "GAHC010160832025",
+    "view": "full_record",
+    "findings": [
+     {
+      "type": "hearing_75_4",
+      "verdict": "defect",
+      "provision": "CGST Act s.75(4)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "notices.0.hearing_date_given",
+        "quote": "By referring to the Summary of the Show Cause Notice issued in GST DRC-01, he has submitted that there is no mention whatsoever about the date of hearing and the Column had been left blank."
+       },
+       {
+        "source": "statute",
+        "ref": "CGST Act s.75(4)",
+        "quote": "(4) An opportunity of hearing shall be granted where a request is received in writing from the person chargeable with tax or penalty, or where any adverse decision is contemplated against such person."
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 0.9
+     },
+     {
+      "type": "adjournment_75_5",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(5)",
+      "evidence": [],
+      "missing_facts": [
+       "adjournment requests"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "reply_not_considered",
+      "verdict": "no_defect",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [],
+      "missing_facts": [],
+      "confidence": 0.8,
+      "note": "does not apply: no reply"
+     },
+     {
+      "type": "non_speaking_order",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [],
+      "missing_facts": [
+       "The record does not provide the full text or contents of the order to check if the proper officer set out the relevant facts and the basis of his decision as required by section 75(6)."
+      ],
+      "confidence": 1.0
+     },
+     {
+      "type": "demand_beyond_scn",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(7)",
+      "evidence": [],
+      "missing_facts": [
+       "notice grounds"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "service_169",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.169(1)",
+      "evidence": [],
+      "missing_facts": [
+       "which portal tab or other mode was used"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "signature",
+      "verdict": "defect",
+      "provision": "CGST Rules r.26(3)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "notices.0.signed",
+        "quote": "It is contended that the attachment as well as the Summary of the Order uploaded in GST DRC-01 and GST DRC-07 were not authenticated by any signature of the Proper Officer."
+       },
+       {
+        "source": "statute",
+        "ref": "CGST Rules r.26(3)",
+        "quote": "(3)All notices, certificates and orders under the provisions of this Chapter shall be issued electronically by the proper officer or any other officer authorised to issue such notices or certificates or orders, through digital signature certificate[or through E-signature as specified under the provisions of the Information Technology Act, 2000 (21 of 2000) or verified by any other mode of signatur"
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 0.9
+     },
+     {
+      "type": "summary_only",
+      "verdict": "defect",
+      "provision": "CGST Rules r.142(1)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "notices.0.summary_only",
+        "quote": "The learned counsel, however, fairly submitted that there is no separate Show Cause Notice apart from the determination of tax enclosed to the Summary of the Show Cause Notice."
+       },
+       {
+        "source": "statute",
+        "ref": "CGST Rules r.142(1)",
+        "quote": "(1) The proper officer shall serve, along with the (a) notice issued under section 52 or section 73 or section 74 or section 76 or section 122 or section 123 or section 124 or section 125 or section 127 or section 129 or section 130, a summary thereof electronically in FORM GST DRC-01, (b) statement under sub-section (3) of section 73 or sub-section (3) of section 74, a summary thereof electronica"
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 0.9
+     },
+     {
+      "type": "limitation",
+      "verdict": "contested",
+      "provision": "CGST Act s.73(10)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "financial_years",
+        "quote": "The petitioner was issued a Summary of Show Cause dated 28.09.2023 in GST DRC-01 for the tax period from July 2017- March 2018 along with an attachment as regards the determination of tax."
+       },
+       {
+        "source": "record",
+        "ref": "notices.0.date",
+        "quote": "The petitioner was issued a Summary of Show Cause dated 28.09.2023 in GST DRC-01 for the tax period from July 2017- March 2018 along with an attachment as regards the determination of tax."
+       },
+       {
+        "source": "record",
+        "ref": "order.date",
+        "quote": "Subsequent thereto, an order was passed on 28.12.2023 in GST DRC- 07 and the reason assigned is that the assessee failed to make payment within 30 days of issue of notice."
+       },
+       {
+        "source": "statute",
+        "ref": "CGST Act s.73(10)",
+        "quote": "(10) The proper officer shall issue the order under sub-section (9) within three years from the due date for furnishing of annual return for the financial year to which the tax not paid or short paid or input tax credit wrongly availed or utilised relates to or within three years from the date of erroneous refund."
+       },
+       {
+        "source": "caselaw",
+        "ref": "DLHC010397042024 para 2",
+        "quote": "2. The petitioner also impugns the Notification No. 9/2023-Central Tax dated 31.03.2023 (hereafter the impugned notification), whereby the time limit specified under Section 73(10) of the CGST Act for passing an order under Section 73(9) of the CGST Act, inter-alia, for the year 2017-18 was extended"
+       },
+       {
+        "source": "caselaw",
+        "ref": "DLHC010397352024 para 2",
+        "quote": "2. The petitioner also impugns the Notification No. 9/2023-Central Tax dated 31.03.2023 (hereafter the impugned notification), whereby the time limit specified under Section 73(10) of the CGST Act for passing an order under Section 73(9) of the CGST Act, inter alia, for the year 2017-18 was extended"
+       },
+       {
+        "source": "caselaw",
+        "ref": "HCMA013145892025 para 5",
+        "quote": "5. The learned counsel for the petitioner submits that the extension of limitation in exercise of power conferred under Section 168A of the CGST Act, 2017, vide Notification No.09/2023-CT dated 31.03.2023 and 56/2023-CT dated 28.12.2023, does not extend the period prescribed under Section 73(10) of "
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 0.6,
+      "note": "in time only because of the s.168A extension notifications, whose validity is challenged"
+     },
+     {
+      "type": "extension_notification_validity",
+      "verdict": "contested",
+      "provision": "CGST Act s.168A",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "financial_years",
+        "quote": "The petitioner was issued a Summary of Show Cause dated 28.09.2023 in GST DRC-01 for the tax period from July 2017- March 2018 along with an attachment as regards the determination of tax."
+       },
+       {
+        "source": "record",
+        "ref": "order.date",
+        "quote": "Subsequent thereto, an order was passed on 28.12.2023 in GST DRC- 07 and the reason assigned is that the assessee failed to make payment within 30 days of issue of notice."
+       },
+       {
+        "source": "statute",
+        "ref": "CGST Act s.168A",
+        "quote": "168A. Power of Government to extend time limit in special circumstances.— (1) Notwithstanding anything contained in this Act, the Government may, on the recommendations of the Council, by notification, extend the time limit specified in, or prescribed or notified under, this Act in respect of actions which cannot be completed of complied with due to force majeure. (2) The power to issue notificati"
+       },
+       {
+        "source": "caselaw",
+        "ref": "DLHC010615492025 para 5",
+        "quote": "5. The validity of the impugned notification was under consideration before this Court in a batch of petitions with the lead petition being W.P.(C) 16499/2023 titled ‘DJST Traders Pvt. Ltd. vs. Union of India and Ors.’. In the said batch of petitions, on 22nd April, 2025, the parties were heard at l"
+       },
+       {
+        "source": "caselaw",
+        "ref": "DLHC010539282025 para 5",
+        "quote": "5. The validity of the impugned notifications was under consideration before this Court in a batch of petitions with the lead petition being W.P.(C) 16499/2023 titled ‘DJST Traders Pvt. Ltd. vs. Union of India and Ors.’. In the said batch of petitions, on 22nd April, 2025, the parties were heard at "
+       },
+       {
+        "source": "caselaw",
+        "ref": "DLHC010545592025 para 5",
+        "quote": "5. The validity of the impugned notification was under consideration before this Court in a batch of petitions with the lead petition being W.P.(C) 16499/2023 titled ‘DJST Traders Pvt. Ltd. vs. Union of India and Ors.’. In the said batch of petitions, on 22nd April, 2025, the parties were heard at l"
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 0.7,
+      "note": "the order is in time only under the s.168A extension notifications"
+     },
+     {
+      "type": "consolidated_scn",
+      "verdict": "no_defect",
+      "provision": "CGST Act s.73(1)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "financial_years",
+        "quote": "The petitioner was issued a Summary of Show Cause dated 28.09.2023 in GST DRC-01 for the tax period from July 2017- March 2018 along with an attachment as regards the determination of tax."
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 0.8
+     },
+     {
+      "type": "section_74_ingredients",
+      "verdict": "no_defect",
+      "provision": "CGST Act s.74(1)",
+      "evidence": [],
+      "missing_facts": [],
+      "confidence": 0.8,
+      "note": "does not apply: not 74"
+     },
+     {
+      "type": "other_procedural",
+      "verdict": "cant_tell",
+      "provision": null,
+      "evidence": [],
+      "missing_facts": [
+       "The record does not state any other clear breach of GST procedure outside of the specified categories."
+      ],
+      "confidence": 1.0
+     }
+    ],
+    "handoff": {
+     "escalate": false,
+     "reasons": []
+    },
+    "actions": [],
+    "missing_facts_asked": [
+     "Whether the attachment to the DRC-01 contained sufficient particulars of tax, interest, and penalty as required under Section 73(1) even if titled as a determination of tax rather than a formal show cause notice",
+     "Whether any physical or electronic copy of the detailed show cause notice was made available to the petitioner apart from the DRC-01 summary and tax determination attachment",
+     "Whether the petitioner had accessed the GST portal and viewed the notice/attachment, and the exact date of such access"
+    ],
+    "usage": {
+     "calls": 2,
+     "tokens_in": 6398,
+     "tokens_out": 1298,
+     "seconds": 14.62
+    },
+    "system": "noticecheck_v1",
+    "run_id": "nc_gemini_s1",
+    "trace_file": "runs/nc_gemini_s1/traces/GAHC010160832025.jsonl"
+   },
+   "trace": [
+    {
+     "step": 1,
+     "stage": "plan",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 4243,
+     "tokens_out": 1157,
+     "seconds": 10.49,
+     "error": null
+    },
+    {
+     "step": 2,
+     "stage": "plan",
+     "tool": "limitation_check",
+     "args": {
+      "provision": "73",
+      "financial_year": "2017-18",
+      "scn_date": "2023-09-28",
+      "order_date": "2023-12-28"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'annual_return_due': '2020-02-05', 'scn_last_date': '2023-09-30', 'order_last_date': '2023-12-31', 'scn_in_time': True, 'order_in_time': True, 'extension_notifications_used': ['13/2022-Central Tax da",
+     "seconds": 0.003
+    },
+    {
+     "step": 3,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(4)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(4)', 'text': '(4) An opportunity of hearing shall be granted where a request is received in writing from the person chargeable with tax or penalty, or where any adverse decision",
+     "seconds": 0.001
+    },
+    {
+     "step": 4,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(6)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(6)', 'text': '(6) The proper officer, in his order, shall set out the relevant facts and the basis of his decision.', 'heading': 'General provisions relating to determination of",
+     "seconds": 0.002
+    },
+    {
+     "step": 5,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.169"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.169', 'text': '169. Service of notice in certain circumstances.—(1) Any decision, order, summons, notice or other communication under this Act or the rules made thereunder shall be",
+     "seconds": 0.002
+    },
+    {
+     "step": 6,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Rules r.142"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Rules r.142', 'text': '142. Notice and order for demand of amounts payable under the Act.-(1) The proper officer shall serve, along with the (a) notice issued under section 52 or section",
+     "seconds": 0.001
+    },
+    {
+     "step": 7,
+     "stage": "plan",
+     "tool": "caselaw_search",
+     "args": {
+      "query": "DRC-01 summary without detailed show cause notice attachment signature"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "[{'cnr': 'HCMA010337612026', 'court': 'Madras', 'decision_date': '2026-02-26', 'para': 5, 'text': '5. That apart, it is submitted by the learned counsel for the Petitioner that no detailed Show Cause ",
+     "seconds": 0.058
+    },
+    {
+     "step": 8,
+     "stage": "precondition_check",
+     "defect": "hearing_75_4",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "defect"
+    },
+    {
+     "step": 9,
+     "stage": "precondition_check",
+     "defect": "adjournment_75_5",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 10,
+     "stage": "precondition_check",
+     "defect": "service_169",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 11,
+     "stage": "precondition_check",
+     "defect": "signature",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "defect"
+    },
+    {
+     "step": 12,
+     "stage": "precondition_check",
+     "defect": "summary_only",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "defect"
+    },
+    {
+     "step": 13,
+     "stage": "precondition_check",
+     "defect": "limitation",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "contested"
+    },
+    {
+     "step": 14,
+     "stage": "precondition_check",
+     "defect": "extension_notification_validity",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "contested"
+    },
+    {
+     "step": 15,
+     "stage": "precondition_check",
+     "defect": "consolidated_scn",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "no_defect"
+    },
+    {
+     "step": 16,
+     "stage": "precondition_check",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 2155,
+     "tokens_out": 141,
+     "seconds": 4.13,
+     "error": null
+    },
+    {
+     "step": 17,
+     "stage": "precondition_check",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Rules r.26(3)"
+     },
+     "by": "code",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Rules r.26(3)', 'text': '(3)All notices, certificates and orders under the provisions of this Chapter shall be issued electronically by the proper officer or any other officer authorised",
+     "seconds": 0.002
+    },
+    {
+     "step": 18,
+     "stage": "precondition_check",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Rules r.142(1)"
+     },
+     "by": "code",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Rules r.142(1)', 'text': '(1) The proper officer shall serve, along with the (a) notice issued under section 52 or section 73 or section 74 or section 76 or section 122 or section 123 or",
+     "seconds": 0.001
+    },
+    {
+     "step": 19,
+     "stage": "precondition_check",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.73(10)"
+     },
+     "by": "code",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.73(10)', 'text': '(10) The proper officer shall issue the order under sub-section (9) within three years from the due date for furnishing of annual return for the financial year to",
+     "seconds": 0.002
+    },
+    {
+     "step": 20,
+     "stage": "precondition_check",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.168A"
+     },
+     "by": "code",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.168A', 'text': '168A. Power of Government to extend time limit in special circumstances.— (1) Notwithstanding anything contained in this Act, the Government may, on the recommendat",
+     "seconds": 0.002
+    },
+    {
+     "step": 21,
+     "stage": "verify",
+     "tool": "caselaw_search",
+     "args": {
+      "query": "time limit section 73(10) extension notification 168A validity",
+      "k": 3
+     },
+     "by": "code",
+     "ok": true,
+     "output_summary": "[{'cnr': 'DLHC010397042024', 'court': 'Delhi', 'decision_date': '2024-07-11', 'para': 2, 'text': '2. The petitioner also impugns the Notification No. 9/2023-Central Tax dated 31.03.2023 (hereafter the",
+     "seconds": 0.028
+    },
+    {
+     "step": 22,
+     "stage": "verify",
+     "tool": "caselaw_search",
+     "args": {
+      "query": "validity of Notification 9/2023 56/2023 extension section 168A",
+      "k": 3
+     },
+     "by": "code",
+     "ok": true,
+     "output_summary": "[{'cnr': 'DLHC010615492025', 'court': 'Delhi', 'decision_date': '2025-08-26', 'para': 5, 'text': '5. The validity of the impugned notification was under consideration before this Court in a batch of p",
+     "seconds": 0.021
+    },
+    {
+     "step": 23,
+     "stage": "handoff",
+     "ok": true,
+     "output_summary": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "HCMA012219242024",
+  "court": "Madras",
+  "case_no": "WP/36089/2024",
+  "decision_date": "2024-11-27",
+  "inputs": {
+   "full_record": {
+    "cnr": "HCMA012219242024",
+    "view": "full_record",
+    "as_of_date": "2024-09-01",
+    "record": {
+     "cnr": "HCMA012219242024",
+     "schema_version": "0.1",
+     "court": "Madras",
+     "case_no": "WP/36089/2024",
+     "decision_date": "2024-11-27",
+     "document_contents": [
+      {
+       "type": "scn_ground",
+       "quote": "Further verification of 26AS statement revealed that apart from Government Departments, the tax payer has also provided certain services to the following whereby TDS has been deducted under section 194C.",
+       "para": 4
+      },
+      {
+       "type": "reply_point",
+       "quote": "The nature of transaction involved in this case is supply of service by way of giving or renting of vehicles on hire, a means of transportation of goods road to a major player M/s Zinc Foods (P) Ltd., who provides GTA Service falling under tariff heading 9966 or 9973 is NIL rated as per Notification No.12/2017 - Central Tax (Rate) dated 28.06.2017/",
+       "para": 5
+      },
+      {
+       "type": "scn_ground",
+       "quote": "It is noticed that the tax payer has incurred Lorry freight under the expenses schedule of profit, loss account statement for the year 2020-21 as below:",
+       "para": 7
+      },
+      {
+       "type": "reply_point",
+       "quote": "With regard to this defect it is stated that I have paid tax dues of CGST Rs. 1,02,502/- and SGST Rs. 1,02,502/- under RCM along with interest on lorry freight turnover of Rs.41,00,087/- through DRC-03 dated 25.05.2022.",
+       "para": 8
+      },
+      {
+       "type": "order_reasoning",
+       "quote": "For the defect the taxpayer not submitted any relevant documents, hence the taxpayer reply is not accepted.",
+       "para": 8
+      }
+     ],
+     "events": [
+      {
+       "date": "2023-11-15",
+       "type": "other",
+       "quote": "While so, the petitioner's place of business was inspected on the basis of authorization in terms of Section 67(1) of TNGST Act, 2017 on 15.11.2023.",
+       "para": 2
+      },
+      {
+       "date": "2024-06-05",
+       "type": "scn_issued",
+       "quote": "The relevant portion of the Show Cause Notice dated 05.06.2024 is extracted hereunder:",
+       "para": 4
+      },
+      {
+       "date": "2024-07-03",
+       "type": "reply_filed",
+       "quote": "In response, the petitioner filed its reply on 03.07.2024 wherein it was explained in detail the nature of transaction.",
+       "para": 5
+      },
+      {
+       "date": "2024-07-03",
+       "type": "reply_filed",
+       "quote": "The petitioner submitted its reply dated 03.07.2024 in response to the above proposal inter alia highlighting that the taxable value of supplies which are proposed in the Show Cause Notice comprises of two elements viz., Lorry freight and transport income.",
+       "para": 8
+      },
+      {
+       "date": "2024-08-31",
+       "type": "order_passed",
+       "quote": "along with detailed order in Reference No:33ADXPB2142C1Z1/2020-21 dated 31.08.2024 and quash the same,",
+       "para": 0
+      }
+     ],
+     "financial_years": {
+      "value": [
+       "2020-21"
+      ],
+      "quote": "During the relevant period viz., 2020-21, the petitioner filed its return and paid the appropriate taxes.",
+      "para": 2
+     },
+     "notices": [
+      {
+       "date": {
+        "value": "2024-06-05",
+        "quote": "The relevant portion of the Show Cause Notice dated 05.06.2024 is extracted hereunder:",
+        "para": 4
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "signed": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "summary_only": {
+        "value": null,
+        "quote": null,
+        "para": null
+       }
+      }
+     ],
+     "order": {
+      "date": {
+       "value": "2024-08-31",
+       "quote": "along with detailed order in Reference No:33ADXPB2142C1Z1/2020-21 dated 31.08.2024 and quash the same,",
+       "para": 0
+      },
+      "signed": {
+       "value": null,
+       "quote": null,
+       "para": null
+      },
+      "service_mode": {
+       "value": null,
+       "quote": null,
+       "para": null
+      }
+     },
+     "provision": {
+      "value": null,
+      "quote": null,
+      "para": null
+     }
+    }
+   },
+   "notice_only": {
+    "cnr": "HCMA012219242024",
+    "view": "notice_only",
+    "as_of_date": "2024-06-06",
+    "record": {
+     "cnr": "HCMA012219242024",
+     "schema_version": "0.1",
+     "court": "Madras",
+     "case_no": "WP/36089/2024",
+     "decision_date": "2024-11-27",
+     "financial_years": {
+      "value": [
+       "2020-21"
+      ],
+      "quote": "During the relevant period viz., 2020-21, the petitioner filed its return and paid the appropriate taxes.",
+      "para": 2
+     },
+     "notices": [
+      {
+       "date": {
+        "value": "2024-06-05",
+        "quote": "The relevant portion of the Show Cause Notice dated 05.06.2024 is extracted hereunder:",
+        "para": 4
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "signed": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "summary_only": {
+        "value": null,
+        "quote": null,
+        "para": null
+       }
+      }
+     ],
+     "provision": {
+      "value": null,
+      "quote": null,
+      "para": null
+     }
+    }
+   }
+  },
+  "court_findings": [
+   {
+    "type": "reply_not_considered",
+    "finding": "defect_found",
+    "quote": "On perusal of the impugned order of assessment, this Court is of the view that there is merit in the submission of the learned counsel for the petitioner that the impugned order suffers from non-application of mind inasmuch it merely reiterates the proposal and does not deal with any of the aspects set out in the reply in respect of the above two issues.",
+    "para": 12
+   },
+   {
+    "type": "non_speaking_order",
+    "finding": "defect_found",
+    "quote": "On perusal of the impugned order of assessment, this Court is of the view that there is merit in the submission of the learned counsel for the petitioner that the impugned order suffers from non-application of mind inasmuch it merely reiterates the proposal and does not deal with any of the aspects set out in the reply in respect of the above two issues.",
+    "para": 12
+   }
+  ],
+  "outcome": {
+   "disposition": "disposed",
+   "remanded": true,
+   "quote": "Accordingly, the writ petition stands disposed of.",
+   "para": 14
+  },
+  "recorded_run": {
+   "system": "NoticeCheck + gemini-3.5-flash-lite (research run nc_gemini_s1)",
+   "output": {
+    "cnr": "HCMA012219242024",
+    "view": "full_record",
+    "findings": [
+     {
+      "type": "hearing_75_4",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(4)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.hearing_date_given",
+       "notices.0.hearing_date",
+       "hearing events"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "adjournment_75_5",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(5)",
+      "evidence": [],
+      "missing_facts": [
+       "adjournment requests"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "reply_not_considered",
+      "verdict": "defect",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "model",
+        "quote": "For the defect the taxpayer not submitted any relevant documents, hence the taxpayer reply is not accepted."
+       },
+       {
+        "source": "statute",
+        "ref": "CGST Act s.75(6)",
+        "quote": "(6) The proper officer, in his order, shall set out the relevant facts and the basis of his decision."
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 1
+     },
+     {
+      "type": "non_speaking_order",
+      "verdict": "defect",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "model",
+        "quote": "For the defect the taxpayer not submitted any relevant documents, hence the taxpayer reply is not accepted."
+       },
+       {
+        "source": "statute",
+        "ref": "CGST Act s.75(6)",
+        "quote": "(6) The proper officer, in his order, shall set out the relevant facts and the basis of his decision."
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 1
+     },
+     {
+      "type": "demand_beyond_scn",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(7)",
+      "evidence": [],
+      "missing_facts": [
+       "The total amount of tax, interest, and penalty specified in the notice versus the final demanded amount in the order."
+      ],
+      "confidence": 1
+     },
+     {
+      "type": "service_169",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.169(1)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.service_mode",
+       "order.service_mode"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "signature",
+      "verdict": "cant_tell",
+      "provision": "CGST Rules r.26(3)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.signed",
+       "order.signed"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "summary_only",
+      "verdict": "cant_tell",
+      "provision": "CGST Rules r.142(1)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.summary_only"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "limitation",
+      "verdict": "no_defect",
+      "provision": null,
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "financial_years",
+        "quote": "During the relevant period viz., 2020-21, the petitioner filed its return and paid the appropriate taxes."
+       },
+       {
+        "source": "record",
+        "ref": "notices.0.date",
+        "quote": "The relevant portion of the Show Cause Notice dated 05.06.2024 is extracted hereunder:"
+       },
+       {
+        "source": "record",
+        "ref": "order.date",
+        "quote": "along with detailed order in Reference No:33ADXPB2142C1Z1/2020-21 dated 31.08.2024 and quash the same,"
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 0.8
+     },
+     {
+      "type": "extension_notification_validity",
+      "verdict": "no_defect",
+      "provision": "CGST Act s.168A",
+      "evidence": [],
+      "missing_facts": [],
+      "confidence": 0.7,
+      "note": "the dates are in time (or late) whether or not the extensions apply"
+     },
+     {
+      "type": "consolidated_scn",
+      "verdict": "no_defect",
+      "provision": null,
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "financial_years",
+        "quote": "During the relevant period viz., 2020-21, the petitioner filed its return and paid the appropriate taxes."
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 0.8
+     },
+     {
+      "type": "section_74_ingredients",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.74(1)",
+      "evidence": [],
+      "missing_facts": [],
+      "confidence": 0.9
+     },
+     {
+      "type": "other_procedural",
+      "verdict": "cant_tell",
+      "provision": null,
+      "evidence": [],
+      "missing_facts": [
+       "Details regarding personal hearing or any other procedural aspects not captured in the provided facts."
+      ],
+      "confidence": 1
+     }
+    ],
+    "handoff": {
+     "escalate": false,
+     "reasons": []
+    },
+    "actions": [],
+    "missing_facts_asked": [
+     "Whether an opportunity of personal hearing was granted to the petitioner prior to the issuance of the adjudication order dated 31.08.2024.",
+     "Whether the show cause notice dated 05.06.2024 was issued under Section 73 or Section 74 of the CGST Act, 2017.",
+     "Details of any pre-show cause notice consultation or summary of show cause notice in Form GST DRC-01 served upon the petitioner."
+    ],
+    "usage": {
+     "calls": 2,
+     "tokens_in": 3286,
+     "tokens_out": 711,
+     "seconds": 10.67
+    },
+    "system": "noticecheck_v1",
+    "run_id": "nc_gemini_s1",
+    "trace_file": "runs/nc_gemini_s1/traces/HCMA012219242024.jsonl"
+   },
+   "trace": [
+    {
+     "step": 1,
+     "stage": "plan",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 1740,
+     "tokens_out": 397,
+     "seconds": 5.85,
+     "error": null
+    },
+    {
+     "step": 2,
+     "stage": "plan",
+     "tool": "limitation_check",
+     "args": {
+      "provision": "73",
+      "financial_year": "2020-21",
+      "scn_date": "2024-06-05",
+      "order_date": "2024-08-31",
+      "apply_extensions": true
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'annual_return_due': '2022-02-28', 'scn_last_date': '2024-11-28', 'order_last_date': '2025-02-28', 'scn_in_time': True, 'order_in_time': True, 'extension_notifications_used': [], 'contested': False, ",
+     "seconds": 0.004
+    },
+    {
+     "step": 3,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(4)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(4)', 'text': '(4) An opportunity of hearing shall be granted where a request is received in writing from the person chargeable with tax or penalty, or where any adverse decision",
+     "seconds": 0.002
+    },
+    {
+     "step": 4,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(6)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(6)', 'text': '(6) The proper officer, in his order, shall set out the relevant facts and the basis of his decision.', 'heading': 'General provisions relating to determination of",
+     "seconds": 0.002
+    },
+    {
+     "step": 5,
+     "stage": "precondition_check",
+     "defect": "hearing_75_4",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 6,
+     "stage": "precondition_check",
+     "defect": "adjournment_75_5",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 7,
+     "stage": "precondition_check",
+     "defect": "service_169",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 8,
+     "stage": "precondition_check",
+     "defect": "signature",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 9,
+     "stage": "precondition_check",
+     "defect": "summary_only",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 10,
+     "stage": "precondition_check",
+     "defect": "limitation",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "no_defect"
+    },
+    {
+     "step": 11,
+     "stage": "precondition_check",
+     "defect": "extension_notification_validity",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "no_defect"
+    },
+    {
+     "step": 12,
+     "stage": "precondition_check",
+     "defect": "consolidated_scn",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "no_defect"
+    },
+    {
+     "step": 13,
+     "stage": "precondition_check",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(7)"
+     },
+     "by": "code",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(7)', 'text': '(7) The amount of tax, interest and penalty demanded in the order shall not be in excess of the amount specified in the notice and no demand shall be confirmed on ",
+     "seconds": 0.002
+    },
+    {
+     "step": 14,
+     "stage": "precondition_check",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 1546,
+     "tokens_out": 314,
+     "seconds": 4.82,
+     "error": null
+    },
+    {
+     "step": 15,
+     "stage": "handoff",
+     "ok": true,
+     "output_summary": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "WBCHCJ0050492025",
+  "court": "Calcutta",
+  "case_no": "WPA/2116/2025",
+  "decision_date": "2025-11-03",
+  "inputs": {
+   "full_record": {
+    "cnr": "WBCHCJ0050492025",
+    "view": "full_record",
+    "as_of_date": "2023-12-15",
+    "record": {
+     "cnr": "WBCHCJ0050492025",
+     "schema_version": "0.1",
+     "court": "Calcutta",
+     "case_no": "WPA/2116/2025",
+     "decision_date": "2025-11-03",
+     "document_contents": [],
+     "events": [
+      {
+       "date": "2023-09-08",
+       "type": "scn_issued",
+       "quote": "the petitioner shall file the reply to the show-cause notice dated September 8, 2023 within a period of three (3) weeks from the date of receipt of a server copy of this order",
+       "para": 16
+      },
+      {
+       "date": null,
+       "type": "reply_not_filed",
+       "quote": "No reply to the show-cause notice was filed and the Proper Officer passed an order dated December 14, 2023 under Section 73 (9) of the CGST Act, 2017 determining the tax, interest and penalty.",
+       "para": 3
+      },
+      {
+       "date": "2023-12-14",
+       "type": "order_passed",
+       "quote": "No reply to the show-cause notice was filed and the Proper Officer passed an order dated December 14, 2023 under Section 73 (9) of the CGST Act, 2017 determining the tax, interest and penalty.",
+       "para": 3
+      },
+      {
+       "date": "2025-06-23",
+       "type": "appeal_dismissed",
+       "quote": "By the order impugned, the appeal preferred by the petitioner was rejected on the ground that the same was presented after the condonable period of 30 days as per the CGST Act, 2017.",
+       "para": 2
+      }
+     ],
+     "financial_years": {
+      "value": null,
+      "quote": null,
+      "para": null
+     },
+     "notices": [
+      {
+       "date": {
+        "value": "2023-09-08",
+        "quote": "the petitioner shall file the reply to the show-cause notice dated September 8, 2023 within a period of three (3) weeks from the date of receipt of a server copy of this order",
+        "para": 16
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": "portal_additional_notices_tab",
+        "quote": "It is not in dispute that the show-cause notice was issued under the “Additional Notices and Orders” Tab and not under the normal Tab.",
+        "para": 11
+       },
+       "signed": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "summary_only": {
+        "value": null,
+        "quote": null,
+        "para": null
+       }
+      }
+     ],
+     "order": {
+      "date": {
+       "value": "2023-12-14",
+       "quote": "No reply to the show-cause notice was filed and the Proper Officer passed an order dated December 14, 2023 under Section 73 (9) of the CGST Act, 2017 determining the tax, interest and penalty.",
+       "para": 3
+      },
+      "signed": {
+       "value": null,
+       "quote": null,
+       "para": null
+      },
+      "service_mode": {
+       "value": null,
+       "quote": null,
+       "para": null
+      }
+     },
+     "provision": {
+      "value": "73",
+      "quote": "A show-cause notice under Section 73(1) of the CGST Act, 2017 was issued calling upon the petitioner to show-cause as to why the demand raised in the show-cause should not be paid by him.",
+      "para": 3
+     }
+    }
+   },
+   "notice_only": {
+    "cnr": "WBCHCJ0050492025",
+    "view": "notice_only",
+    "as_of_date": "2023-09-09",
+    "record": {
+     "cnr": "WBCHCJ0050492025",
+     "schema_version": "0.1",
+     "court": "Calcutta",
+     "case_no": "WPA/2116/2025",
+     "decision_date": "2025-11-03",
+     "financial_years": {
+      "value": null,
+      "quote": null,
+      "para": null
+     },
+     "notices": [
+      {
+       "date": {
+        "value": "2023-09-08",
+        "quote": "the petitioner shall file the reply to the show-cause notice dated September 8, 2023 within a period of three (3) weeks from the date of receipt of a server copy of this order",
+        "para": 16
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": "portal_additional_notices_tab",
+        "quote": "It is not in dispute that the show-cause notice was issued under the “Additional Notices and Orders” Tab and not under the normal Tab.",
+        "para": 11
+       },
+       "signed": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "summary_only": {
+        "value": null,
+        "quote": null,
+        "para": null
+       }
+      }
+     ],
+     "provision": {
+      "value": "73",
+      "quote": "A show-cause notice under Section 73(1) of the CGST Act, 2017 was issued calling upon the petitioner to show-cause as to why the demand raised in the show-cause should not be paid by him.",
+      "para": 3
+     }
+    }
+   }
+  },
+  "court_findings": [
+   {
+    "type": "service_169",
+    "finding": "defect_found",
+    "quote": "Since the show-cause notice was uploaded only under the additional tab as opposed to the normal tab, this Court is of the considered view that such uploading under the additional tab could not constitute due communication of the show-cause notice upon the petitioner against whom an adverse decision was contemplated.",
+    "para": 13
+   }
+  ],
+  "outcome": {
+   "disposition": "disposed",
+   "remanded": true,
+   "quote": "The order dated December 14, 2023 passed by the Superintendent, CGST & Central Excise being the respondent No.2 and the order of the appellate authority dated June 23, 2025 are set aside subject to the condition that the petitioner shall file the reply to the show-cause notice dated September 8, 2023 within a period of three (3) weeks from the date of receipt of a server copy of this order and if such reply is filed within the time limit as mentioned hereinbefore, the respondent No.2 shall, after considering the representation/reply to the show-cause pass orders in accordance with law after giving a reasonable opportunity of hearing to the petitioner or his authorised representatives, which shall be communicated to the petitioner immediately thereafter.",
+   "para": 16
+  },
+  "recorded_run": {
+   "system": "NoticeCheck + gemini-3.5-flash-lite (research run nc_gemini_s1)",
+   "output": {
+    "cnr": "WBCHCJ0050492025",
+    "view": "full_record",
+    "findings": [
+     {
+      "type": "hearing_75_4",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(4)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.hearing_date_given",
+       "notices.0.hearing_date",
+       "hearing events"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "adjournment_75_5",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(5)",
+      "evidence": [],
+      "missing_facts": [
+       "adjournment requests"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "reply_not_considered",
+      "verdict": "no_defect",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [],
+      "missing_facts": [],
+      "confidence": 0.8,
+      "note": "does not apply: no reply"
+     },
+     {
+      "type": "non_speaking_order",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [],
+      "missing_facts": [
+       "order contents"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "demand_beyond_scn",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(7)",
+      "evidence": [],
+      "missing_facts": [
+       "notice grounds",
+       "order contents"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "service_169",
+      "verdict": "defect",
+      "provision": "CGST Act s.169(1)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "notices.0.service_mode",
+        "quote": "It is not in dispute that the show-cause notice was issued under the “Additional Notices and Orders” Tab and not under the normal Tab."
+       },
+       {
+        "source": "statute",
+        "ref": "CGST Act s.169(1)",
+        "quote": "(1) Any decision, order, summons, notice or other communication under this Act or the rules made thereunder shall be served by any one of the following methods, namely:— (a) by giving or tendering it directly or by a messenger including a courier to the addressee or the taxable person or to his manager or authorised representative or an advocate or a tax practitioner holding authority to appear in"
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 0.8
+     },
+     {
+      "type": "signature",
+      "verdict": "cant_tell",
+      "provision": "CGST Rules r.26(3)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.signed",
+       "order.signed"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "summary_only",
+      "verdict": "cant_tell",
+      "provision": "CGST Rules r.142(1)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.summary_only"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "limitation",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.73(10)",
+      "evidence": [],
+      "missing_facts": [
+       "financial_years"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "extension_notification_validity",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.168A",
+      "evidence": [],
+      "missing_facts": [
+       "provision",
+       "financial_years",
+       "order.date"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "consolidated_scn",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.73(1)",
+      "evidence": [],
+      "missing_facts": [
+       "financial_years"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "section_74_ingredients",
+      "verdict": "no_defect",
+      "provision": "CGST Act s.74(1)",
+      "evidence": [],
+      "missing_facts": [],
+      "confidence": 0.8,
+      "note": "does not apply: not 74"
+     },
+     {
+      "type": "other_procedural",
+      "verdict": "cant_tell",
+      "provision": null,
+      "evidence": [],
+      "missing_facts": [
+       "The record does not state any other clear breach of GST procedure apart from the specified categories."
+      ],
+      "confidence": 1.0
+     }
+    ],
+    "handoff": {
+     "escalate": true,
+     "reasons": [
+      "unclear"
+     ]
+    },
+    "actions": [],
+    "missing_facts_asked": [
+     "Financial year(s) to which the show-cause notice and the demand order pertain",
+     "Date of service of the show-cause notice dated September 8, 2023",
+     "Whether an opportunity of personal hearing was requested by the petitioner or granted by the Proper Officer before passing the order dated December 14, 2023"
+    ],
+    "usage": {
+     "calls": 2,
+     "tokens_in": 4835,
+     "tokens_out": 846,
+     "seconds": 14.55
+    },
+    "system": "noticecheck_v1",
+    "run_id": "nc_gemini_s1",
+    "trace_file": "runs/nc_gemini_s1/traces/WBCHCJ0050492025.jsonl"
+   },
+   "trace": [
+    {
+     "step": 1,
+     "stage": "plan",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 3422,
+     "tokens_out": 783,
+     "seconds": 9.61,
+     "error": null
+    },
+    {
+     "step": 2,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(4)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(4)', 'text': '(4) An opportunity of hearing shall be granted where a request is received in writing from the person chargeable with tax or penalty, or where any adverse decision",
+     "seconds": 0.002
+    },
+    {
+     "step": 3,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.169"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.169', 'text': '169. Service of notice in certain circumstances.—(1) Any decision, order, summons, notice or other communication under this Act or the rules made thereunder shall be",
+     "seconds": 0.002
+    },
+    {
+     "step": 4,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.73(10)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.73(10)', 'text': '(10) The proper officer shall issue the order under sub-section (9) within three years from the due date for furnishing of annual return for the financial year to",
+     "seconds": 0.003
+    },
+    {
+     "step": 5,
+     "stage": "plan",
+     "tool": "caselaw_search",
+     "args": {
+      "query": "show cause notice issued under additional notices and orders tab service validity"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "[{'cnr': 'HCMA010206982024', 'court': 'Madras', 'decision_date': '2024-02-08', 'para': 5, 'text': \"5. The documents on record disclose that the respondent issued both an intimation in Form GST DRC-01A",
+     "seconds": 0.072
+    },
+    {
+     "step": 6,
+     "stage": "precondition_check",
+     "defect": "hearing_75_4",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 7,
+     "stage": "precondition_check",
+     "defect": "adjournment_75_5",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 8,
+     "stage": "precondition_check",
+     "defect": "service_169",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "defect"
+    },
+    {
+     "step": 9,
+     "stage": "precondition_check",
+     "defect": "signature",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 10,
+     "stage": "precondition_check",
+     "defect": "summary_only",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 11,
+     "stage": "precondition_check",
+     "defect": "limitation",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 12,
+     "stage": "precondition_check",
+     "defect": "extension_notification_validity",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 13,
+     "stage": "precondition_check",
+     "defect": "consolidated_scn",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 14,
+     "stage": "precondition_check",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 1413,
+     "tokens_out": 63,
+     "seconds": 4.94,
+     "error": null
+    },
+    {
+     "step": 15,
+     "stage": "precondition_check",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.169(1)"
+     },
+     "by": "code",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.169(1)', 'text': '(1) Any decision, order, summons, notice or other communication under this Act or the rules made thereunder shall be served by any one of the following methods, n",
+     "seconds": 0.002
+    },
+    {
+     "step": 16,
+     "stage": "handoff",
+     "ok": true,
+     "output_summary": "unclear"
+    }
+   ]
+  }
+ },
+ {
+  "id": "HCBM040107542026",
+  "court": "Bombay",
+  "case_no": "WP/2540/2026",
+  "decision_date": "2026-04-10",
+  "inputs": {
+   "full_record": {
+    "cnr": "HCBM040107542026",
+    "view": "full_record",
+    "as_of_date": "2025-12-27",
+    "record": {
+     "cnr": "HCBM040107542026",
+     "schema_version": "0.1",
+     "court": "Bombay",
+     "case_no": "WP/2540/2026",
+     "decision_date": "2026-04-10",
+     "document_contents": [
+      {
+       "type": "fraud_allegation",
+       "quote": "The notice dated 26/06/2025 pertains to financial years 2018-19 to 2021-22 saying that the petitioner has, during this period, suppressed taxable value, and thereby made short payments of Central Goods and Service Tax.",
+       "para": 2
+      }
+     ],
+     "events": [
+      {
+       "date": "2025-06-26",
+       "type": "scn_issued",
+       "quote": "Challenge is to show cause notice dated 26/06/2025 issued by respondent no.1, under Section 74 of The Central Goods and Services Tax Act, 2017 (for short “CGST Act”) as also order dated 26/12/2025 passed by respondent No.2.",
+       "para": 2
+      },
+      {
+       "date": "2025-12-26",
+       "type": "order_passed",
+       "quote": "Challenge is to show cause notice dated 26/06/2025 issued by respondent no.1, under Section 74 of The Central Goods and Services Tax Act, 2017 (for short “CGST Act”) as also order dated 26/12/2025 passed by respondent No.2.",
+       "para": 2
+      }
+     ],
+     "financial_years": {
+      "value": [
+       "2018-19",
+       "2019-20",
+       "2020-21",
+       "2021-22"
+      ],
+      "quote": "The notice dated 26/06/2025 pertains to financial years 2018-19 to 2021-22 saying that the petitioner has, during this period, suppressed taxable value, and thereby made short payments of Central Goods and Service Tax.",
+      "para": 2
+     },
+     "notices": [
+      {
+       "date": {
+        "value": "2025-06-26",
+        "quote": "Challenge is to show cause notice dated 26/06/2025 issued by respondent no.1, under Section 74 of The Central Goods and Services Tax Act, 2017 (for short “CGST Act”) as also order dated 26/12/2025 passed by respondent No.2.",
+        "para": 2
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "signed": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "summary_only": {
+        "value": null,
+        "quote": null,
+        "para": null
+       }
+      }
+     ],
+     "order": {
+      "date": {
+       "value": "2025-12-26",
+       "quote": "Challenge is to show cause notice dated 26/06/2025 issued by respondent no.1, under Section 74 of The Central Goods and Services Tax Act, 2017 (for short “CGST Act”) as also order dated 26/12/2025 passed by respondent No.2.",
+       "para": 2
+      },
+      "signed": {
+       "value": null,
+       "quote": null,
+       "para": null
+      },
+      "service_mode": {
+       "value": null,
+       "quote": null,
+       "para": null
+      }
+     },
+     "provision": {
+      "value": "74",
+      "quote": "Challenge is to show cause notice dated 26/06/2025 issued by respondent no.1, under Section 74 of The Central Goods and Services Tax Act, 2017 (for short “CGST Act”) as also order dated 26/12/2025 passed by respondent No.2.",
+      "para": 2
+     }
+    }
+   },
+   "notice_only": {
+    "cnr": "HCBM040107542026",
+    "view": "notice_only",
+    "as_of_date": "2025-06-27",
+    "record": {
+     "cnr": "HCBM040107542026",
+     "schema_version": "0.1",
+     "court": "Bombay",
+     "case_no": "WP/2540/2026",
+     "decision_date": "2026-04-10",
+     "financial_years": {
+      "value": [
+       "2018-19",
+       "2019-20",
+       "2020-21",
+       "2021-22"
+      ],
+      "quote": "The notice dated 26/06/2025 pertains to financial years 2018-19 to 2021-22 saying that the petitioner has, during this period, suppressed taxable value, and thereby made short payments of Central Goods and Service Tax.",
+      "para": 2
+     },
+     "notices": [
+      {
+       "date": {
+        "value": "2025-06-26",
+        "quote": "Challenge is to show cause notice dated 26/06/2025 issued by respondent no.1, under Section 74 of The Central Goods and Services Tax Act, 2017 (for short “CGST Act”) as also order dated 26/12/2025 passed by respondent No.2.",
+        "para": 2
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "signed": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "summary_only": {
+        "value": null,
+        "quote": null,
+        "para": null
+       }
+      }
+     ],
+     "provision": {
+      "value": "74",
+      "quote": "Challenge is to show cause notice dated 26/06/2025 issued by respondent no.1, under Section 74 of The Central Goods and Services Tax Act, 2017 (for short “CGST Act”) as also order dated 26/12/2025 passed by respondent No.2.",
+      "para": 2
+     }
+    }
+   }
+  },
+  "court_findings": [
+   {
+    "type": "consolidated_scn",
+    "finding": "defect_found",
+    "quote": "The show cause notice dated 26/06/2025 issued by respondent no.1 as also order dated 26/12/2025 passed by respondent no.2, are quashed and set aside.",
+    "para": 15
+   }
+  ],
+  "outcome": {
+   "disposition": "partly_allowed",
+   "remanded": false,
+   "quote": "the petition is partly allowed.",
+   "para": 15
+  },
+  "recorded_run": {
+   "system": "NoticeCheck + gemini-3.5-flash-lite (research run nc_gemini_s1)",
+   "output": {
+    "cnr": "HCBM040107542026",
+    "view": "full_record",
+    "findings": [
+     {
+      "type": "hearing_75_4",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(4)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.hearing_date_given",
+       "notices.0.hearing_date",
+       "hearing events"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "adjournment_75_5",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(5)",
+      "evidence": [],
+      "missing_facts": [
+       "adjournment requests"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "reply_not_considered",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [],
+      "missing_facts": [
+       "reply_filed event",
+       "order contents"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "non_speaking_order",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [],
+      "missing_facts": [
+       "order contents"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "demand_beyond_scn",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(7)",
+      "evidence": [],
+      "missing_facts": [
+       "notice grounds",
+       "order contents"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "service_169",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.169(1)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.service_mode",
+       "order.service_mode"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "signature",
+      "verdict": "cant_tell",
+      "provision": "CGST Rules r.26(3)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.signed",
+       "order.signed"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "summary_only",
+      "verdict": "cant_tell",
+      "provision": "CGST Rules r.142(1)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.summary_only"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "limitation",
+      "verdict": "no_defect",
+      "provision": "CGST Act s.74(10)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "financial_years",
+        "quote": "The notice dated 26/06/2025 pertains to financial years 2018-19 to 2021-22 saying that the petitioner has, during this period, suppressed taxable value, and thereby made short payments of Central Goods and Service Tax."
+       },
+       {
+        "source": "record",
+        "ref": "notices.0.date",
+        "quote": "Challenge is to show cause notice dated 26/06/2025 issued by respondent no.1, under Section 74 of The Central Goods and Services Tax Act, 2017 (for short “CGST Act”) as also order dated 26/12/2025 passed by respondent No.2."
+       },
+       {
+        "source": "record",
+        "ref": "order.date",
+        "quote": "Challenge is to show cause notice dated 26/06/2025 issued by respondent no.1, under Section 74 of The Central Goods and Services Tax Act, 2017 (for short “CGST Act”) as also order dated 26/12/2025 passed by respondent No.2."
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 0.8
+     },
+     {
+      "type": "extension_notification_validity",
+      "verdict": "no_defect",
+      "provision": "CGST Act s.168A",
+      "evidence": [],
+      "missing_facts": [],
+      "confidence": 0.7,
+      "note": "the dates are in time (or late) whether or not the extensions apply"
+     },
+     {
+      "type": "consolidated_scn",
+      "verdict": "contested",
+      "provision": "CGST Act s.74(1)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "financial_years",
+        "quote": "The notice dated 26/06/2025 pertains to financial years 2018-19 to 2021-22 saying that the petitioner has, during this period, suppressed taxable value, and thereby made short payments of Central Goods and Service Tax."
+       },
+       {
+        "source": "statute",
+        "ref": "CGST Act s.74(1)",
+        "quote": "(1) Where it appears to the proper officer that any tax has not been paid or short paid or erroneously refunded or where input tax credit has been wrongly availed or utilised by reason of fraud, or any wilful-misstatement or suppression of facts to evade tax, he shall serve notice on the person chargeable with tax which has not been so paid or which has been so short paid or to whom the refund has"
+       },
+       {
+        "source": "caselaw",
+        "ref": "DLHC010227212025 para 3",
+        "quote": "3. One of the issues that arises in the present petition is as to whether a single Show Cause Notice can be issued for multiple years or not."
+       },
+       {
+        "source": "caselaw",
+        "ref": "DLHC010232952025 para 3",
+        "quote": "3. The primary issue that arises in the present petition is as to whether a single Show Cause Notice can be issued for multiple years or not."
+       },
+       {
+        "source": "caselaw",
+        "ref": "DLHC010242632025 para 3",
+        "quote": "3. The primary issue that arises in the present petition is as to whether a single Show Cause Notice can be issued for multiple years or not."
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 0.7,
+      "note": "one notice for several financial years; High Courts differ on whether this is allowed"
+     },
+     {
+      "type": "section_74_ingredients",
+      "verdict": "no_defect",
+      "provision": "CGST Act s.74(1)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "model",
+        "quote": "The notice dated 26/06/2025 pertains to financial years 2018-19 to 2021-22 saying that the petitioner has, during this period, suppressed taxable value, and thereby made short payments of Central Goods and Service Tax."
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 1.0
+     },
+     {
+      "type": "other_procedural",
+      "verdict": "cant_tell",
+      "provision": null,
+      "evidence": [],
+      "missing_facts": [
+       "The record does not state any other clear breach of GST procedure."
+      ],
+      "confidence": 1.0
+     }
+    ],
+    "handoff": {
+     "escalate": true,
+     "reasons": [
+      "defect_free"
+     ]
+    },
+    "actions": [],
+    "missing_facts_asked": [
+     "Whether an opportunity of personal hearing was granted to the petitioner prior to the issuance of the order dated 26/12/2025.",
+     "Whether the show cause notice and the impugned order were properly served in accordance with Section 169 of the CGST Act.",
+     "Whether the final order confirms demands beyond the specific allegations or particulars raised in the show cause notice."
+    ],
+    "usage": {
+     "calls": 2,
+     "tokens_in": 3020,
+     "tokens_out": 1072,
+     "seconds": 10.43
+    },
+    "system": "noticecheck_v1",
+    "run_id": "nc_gemini_s1",
+    "trace_file": "runs/nc_gemini_s1/traces/HCBM040107542026.jsonl"
+   },
+   "trace": [
+    {
+     "step": 1,
+     "stage": "plan",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 1581,
+     "tokens_out": 864,
+     "seconds": 6.19,
+     "error": null
+    },
+    {
+     "step": 2,
+     "stage": "plan",
+     "tool": "limitation_check",
+     "args": {
+      "provision": "74",
+      "financial_year": "2018-19",
+      "scn_date": "2025-06-26",
+      "order_date": "2025-12-26",
+      "apply_extensions": true
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'annual_return_due': '2020-12-31', 'scn_last_date': '2025-06-30', 'order_last_date': '2025-12-31', 'scn_in_time': True, 'order_in_time': True, 'extension_notifications_used': [], 'contested': False, ",
+     "seconds": 0.004
+    },
+    {
+     "step": 3,
+     "stage": "plan",
+     "tool": "limitation_check",
+     "args": {
+      "provision": "74",
+      "financial_year": "2019-20",
+      "scn_date": "2025-06-26",
+      "order_date": "2025-12-26",
+      "apply_extensions": true
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'annual_return_due': '2021-03-31', 'scn_last_date': '2025-09-30', 'order_last_date': '2026-03-31', 'scn_in_time': True, 'order_in_time': True, 'extension_notifications_used': [], 'contested': False, ",
+     "seconds": 0.002
+    },
+    {
+     "step": 4,
+     "stage": "plan",
+     "tool": "limitation_check",
+     "args": {
+      "provision": "74",
+      "financial_year": "2020-21",
+      "scn_date": "2025-06-26",
+      "order_date": "2025-12-26",
+      "apply_extensions": true
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'annual_return_due': '2022-02-28', 'scn_last_date': '2026-08-28', 'order_last_date': '2027-02-28', 'scn_in_time': True, 'order_in_time': True, 'extension_notifications_used': [], 'contested': False, ",
+     "seconds": 0.002
+    },
+    {
+     "step": 5,
+     "stage": "plan",
+     "tool": "limitation_check",
+     "args": {
+      "provision": "74",
+      "financial_year": "2021-22",
+      "scn_date": "2025-06-26",
+      "order_date": "2025-12-26",
+      "apply_extensions": true
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'annual_return_due': '2022-12-31', 'scn_last_date': '2027-06-30', 'order_last_date': '2027-12-31', 'scn_in_time': True, 'order_in_time': True, 'extension_notifications_used': [], 'contested': False, ",
+     "seconds": 0.002
+    },
+    {
+     "step": 6,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.74(10)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.74(10)', 'text': '(10) The proper officer shall issue the order under sub-section (9) within a period of five years from the due date for furnishing of annual return for the financ",
+     "seconds": 0.001
+    },
+    {
+     "step": 7,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(4)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(4)', 'text': '(4) An opportunity of hearing shall be granted where a request is received in writing from the person chargeable with tax or penalty, or where any adverse decision",
+     "seconds": 0.002
+    },
+    {
+     "step": 8,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(6)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(6)', 'text': '(6) The proper officer, in his order, shall set out the relevant facts and the basis of his decision.', 'heading': 'General provisions relating to determination of",
+     "seconds": 0.002
+    },
+    {
+     "step": 9,
+     "stage": "plan",
+     "tool": "caselaw_search",
+     "args": {
+      "query": "Section 74 time limit COVID extension notifications CGST Act"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "[{'cnr': 'HCMA013145892025', 'court': 'Madras', 'decision_date': '2026-01-08', 'para': 5, 'text': '5. The learned counsel for the petitioner submits that the extension of limitation in exercise of pow",
+     "seconds": 0.024
+    },
+    {
+     "step": 10,
+     "stage": "precondition_check",
+     "defect": "hearing_75_4",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 11,
+     "stage": "precondition_check",
+     "defect": "adjournment_75_5",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 12,
+     "stage": "precondition_check",
+     "defect": "service_169",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 13,
+     "stage": "precondition_check",
+     "defect": "signature",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 14,
+     "stage": "precondition_check",
+     "defect": "summary_only",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 15,
+     "stage": "precondition_check",
+     "defect": "limitation",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "no_defect"
+    },
+    {
+     "step": 16,
+     "stage": "precondition_check",
+     "defect": "extension_notification_validity",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "no_defect"
+    },
+    {
+     "step": 17,
+     "stage": "precondition_check",
+     "defect": "consolidated_scn",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "contested"
+    },
+    {
+     "step": 18,
+     "stage": "precondition_check",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.74(1)"
+     },
+     "by": "code",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.74(1)', 'text': '(1) Where it appears to the proper officer that any tax has not been paid or short paid or erroneously refunded or where input tax credit has been wrongly availed ",
+     "seconds": 0.002
+    },
+    {
+     "step": 19,
+     "stage": "precondition_check",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 1439,
+     "tokens_out": 208,
+     "seconds": 4.24,
+     "error": null
+    },
+    {
+     "step": 20,
+     "stage": "verify",
+     "tool": "caselaw_search",
+     "args": {
+      "query": "single show cause notice for multiple financial years consolidated",
+      "k": 3
+     },
+     "by": "code",
+     "ok": true,
+     "output_summary": "[{'cnr': 'DLHC010227212025', 'court': 'Delhi', 'decision_date': '2025-08-20', 'para': 3, 'text': '3. One of the issues that arises in the present petition is as to whether a single Show Cause Notice c",
+     "seconds": 0.042
+    },
+    {
+     "step": 21,
+     "stage": "handoff",
+     "ok": true,
+     "output_summary": "defect_free"
+    }
+   ]
+  }
+ },
+ {
+  "id": "UPHC020789852025",
+  "court": "Allahabad",
+  "case_no": "WTAX/1099/2025",
+  "decision_date": "2025-10-09",
+  "inputs": {
+   "full_record": {
+    "cnr": "UPHC020789852025",
+    "view": "full_record",
+    "as_of_date": "2024-04-26",
+    "record": {
+     "cnr": "UPHC020789852025",
+     "schema_version": "0.1",
+     "court": "Allahabad",
+     "case_no": "WTAX/1099/2025",
+     "decision_date": "2025-10-09",
+     "document_contents": [],
+     "events": [
+      {
+       "date": "2024-04-25",
+       "type": "order_passed",
+       "quote": "challenging the order dated 25.04.2024 passed under Section 73 of the U.P. Goods and Services Tax Act, 2017",
+       "para": 2
+      },
+      {
+       "date": "2025-09-25",
+       "type": "appeal_dismissed",
+       "quote": "the order dated 25.09.2025 whereby the appeal was dismissed as being beyond limitation",
+       "para": 2
+      }
+     ],
+     "financial_years": {
+      "value": null,
+      "quote": null,
+      "para": null
+     },
+     "notices": [
+      {
+       "date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": false,
+        "quote": "no date was fixed for personal hearing",
+        "para": 4
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "signed": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "summary_only": {
+        "value": null,
+        "quote": null,
+        "para": null
+       }
+      }
+     ],
+     "order": {
+      "date": {
+       "value": "2024-04-25",
+       "quote": "Present petition has been filed challenging the order dated 25.04.2024 passed under Section 73 of the U.P. Goods and Services Tax Act, 2017",
+       "para": 2
+      },
+      "signed": {
+       "value": null,
+       "quote": null,
+       "para": null
+      },
+      "service_mode": {
+       "value": null,
+       "quote": null,
+       "para": null
+      }
+     },
+     "provision": {
+      "value": "73",
+      "quote": "Present petition has been filed challenging the order dated 25.04.2024 passed under Section 73 of the U.P. Goods and Services Tax Act, 2017",
+      "para": 2
+     }
+    }
+   },
+   "notice_only": {
+    "cnr": "UPHC020789852025",
+    "view": "notice_only",
+    "as_of_date": null,
+    "record": {
+     "cnr": "UPHC020789852025",
+     "schema_version": "0.1",
+     "court": "Allahabad",
+     "case_no": "WTAX/1099/2025",
+     "decision_date": "2025-10-09",
+     "financial_years": {
+      "value": null,
+      "quote": null,
+      "para": null
+     },
+     "notices": [
+      {
+       "date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": false,
+        "quote": "no date was fixed for personal hearing",
+        "para": 4
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "signed": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "summary_only": {
+        "value": null,
+        "quote": null,
+        "para": null
+       }
+      }
+     ],
+     "provision": {
+      "value": "73",
+      "quote": "Present petition has been filed challenging the order dated 25.04.2024 passed under Section 73 of the U.P. Goods and Services Tax Act, 2017",
+      "para": 2
+     }
+    }
+   }
+  },
+  "court_findings": [
+   {
+    "type": "hearing_75_4",
+    "finding": "defect_found",
+    "quote": "Since the aforesaid dictum is applicable in the present facts and circumstances, accordingly, the impugned orders cannot be sustained and the orders dated 25.04.2024 & 25.09.2025 are accordingly quashed.",
+    "para": 6
+   }
+  ],
+  "outcome": {
+   "disposition": "allowed",
+   "remanded": true,
+   "quote": "Matter is remanded to the assessing authority to pass fresh order after giving an opportunity of hearing to the petitioner.",
+   "para": 8
+  },
+  "recorded_run": {
+   "system": "NoticeCheck + gemini-3.5-flash-lite (research run nc_gemini_s1)",
+   "output": {
+    "cnr": "UPHC020789852025",
+    "view": "full_record",
+    "findings": [
+     {
+      "type": "hearing_75_4",
+      "verdict": "defect",
+      "provision": "CGST Act s.75(4)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "notices.0.hearing_date_given",
+        "quote": "no date was fixed for personal hearing"
+       },
+       {
+        "source": "statute",
+        "ref": "CGST Act s.75(4)",
+        "quote": "(4) An opportunity of hearing shall be granted where a request is received in writing from the person chargeable with tax or penalty, or where any adverse decision is contemplated against such person."
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 0.9
+     },
+     {
+      "type": "adjournment_75_5",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(5)",
+      "evidence": [],
+      "missing_facts": [
+       "adjournment requests"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "reply_not_considered",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [],
+      "missing_facts": [
+       "reply_filed event",
+       "order contents"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "non_speaking_order",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [],
+      "missing_facts": [
+       "order contents"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "demand_beyond_scn",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(7)",
+      "evidence": [],
+      "missing_facts": [
+       "notice grounds",
+       "order contents"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "service_169",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.169(1)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.service_mode",
+       "order.service_mode"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "signature",
+      "verdict": "cant_tell",
+      "provision": "CGST Rules r.26(3)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.signed",
+       "order.signed"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "summary_only",
+      "verdict": "cant_tell",
+      "provision": "CGST Rules r.142(1)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.summary_only"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "limitation",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.73(10)",
+      "evidence": [],
+      "missing_facts": [
+       "financial_years",
+       "notices.0.date"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "extension_notification_validity",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.168A",
+      "evidence": [],
+      "missing_facts": [
+       "provision",
+       "financial_years",
+       "order.date"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "consolidated_scn",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.73(1)",
+      "evidence": [],
+      "missing_facts": [
+       "financial_years"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "section_74_ingredients",
+      "verdict": "no_defect",
+      "provision": "CGST Act s.74(1)",
+      "evidence": [],
+      "missing_facts": [],
+      "confidence": 0.8,
+      "note": "does not apply: not 74"
+     },
+     {
+      "type": "other_procedural",
+      "verdict": "cant_tell",
+      "provision": null,
+      "evidence": [],
+      "missing_facts": [
+       "The record does not state any other facts regarding other procedural breaches by the department."
+      ],
+      "confidence": 1.0
+     }
+    ],
+    "handoff": {
+     "escalate": true,
+     "reasons": [
+      "unclear"
+     ]
+    },
+    "actions": [],
+    "missing_facts_asked": [
+     "Show cause notice (SCN) issuance date",
+     "Financial year(s) to which the GST demand pertains",
+     "Date of service of the show cause notice",
+     "Whether any request for personal hearing was made by the taxpayer"
+    ],
+    "usage": {
+     "calls": 2,
+     "tokens_in": 2024,
+     "tokens_out": 363,
+     "seconds": 10.73
+    },
+    "system": "noticecheck_v1",
+    "run_id": "nc_gemini_s1",
+    "trace_file": "runs/nc_gemini_s1/traces/UPHC020789852025.jsonl"
+   },
+   "trace": [
+    {
+     "step": 1,
+     "stage": "plan",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 1186,
+     "tokens_out": 272,
+     "seconds": 5.41,
+     "error": null
+    },
+    {
+     "step": 2,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "s.75(4)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(4)', 'text': '(4) An opportunity of hearing shall be granted where a request is received in writing from the person chargeable with tax or penalty, or where any adverse decision",
+     "seconds": 0.002
+    },
+    {
+     "step": 3,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "s.73(10)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.73(10)', 'text': '(10) The proper officer shall issue the order under sub-section (9) within three years from the due date for furnishing of annual return for the financial year to",
+     "seconds": 0.002
+    },
+    {
+     "step": 4,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "s.75(6)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(6)', 'text': '(6) The proper officer, in his order, shall set out the relevant facts and the basis of his decision.', 'heading': 'General provisions relating to determination of",
+     "seconds": 0.001
+    },
+    {
+     "step": 5,
+     "stage": "precondition_check",
+     "defect": "hearing_75_4",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "defect"
+    },
+    {
+     "step": 6,
+     "stage": "precondition_check",
+     "defect": "adjournment_75_5",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 7,
+     "stage": "precondition_check",
+     "defect": "service_169",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 8,
+     "stage": "precondition_check",
+     "defect": "signature",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 9,
+     "stage": "precondition_check",
+     "defect": "summary_only",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 10,
+     "stage": "precondition_check",
+     "defect": "limitation",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 11,
+     "stage": "precondition_check",
+     "defect": "extension_notification_validity",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 12,
+     "stage": "precondition_check",
+     "defect": "consolidated_scn",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 13,
+     "stage": "precondition_check",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 838,
+     "tokens_out": 91,
+     "seconds": 5.32,
+     "error": null
+    },
+    {
+     "step": 14,
+     "stage": "handoff",
+     "ok": true,
+     "output_summary": "unclear"
+    }
+   ]
+  }
+ },
+ {
+  "id": "DLHC010171072024",
+  "court": "Delhi",
+  "case_no": "W.P.(C)/4689/2024",
+  "decision_date": "2024-04-02",
+  "inputs": {
+   "full_record": {
+    "cnr": "DLHC010171072024",
+    "view": "full_record",
+    "as_of_date": "2023-12-27",
+    "record": {
+     "cnr": "DLHC010171072024",
+     "schema_version": "0.1",
+     "court": "Delhi",
+     "case_no": "W.P.(C)/4689/2024",
+     "decision_date": "2024-04-02",
+     "document_contents": [
+      {
+       "type": "scn_ground",
+       "quote": "Perusal of the Show Cause Notice shows that the Department has given separate headings i.e., excess claim Input Tax Credit [“ITC”]; under declaration of ineligible ITC; ITC be reversed on non- business transactions and exempt supplies; under declaration of ineligible ITC and ITC claimed from cancelled dealers, return defaulters and tax nonpayers.",
+       "para": 3
+      },
+      {
+       "type": "reply_point",
+       "quote": "To the said Show Cause Notice, a detailed reply was furnished by the petitioner giving full disclosures under each of the heads.",
+       "para": 3
+      },
+      {
+       "type": "order_reasoning",
+       "quote": "It merely states that “On the basis of reply uploaded by the taxpayer, it has been observed that the same is incomplete, not duly supported by adequate documents and unable to clarify the issue.",
+       "para": 4
+      }
+     ],
+     "events": [
+      {
+       "date": "2023-09-25",
+       "type": "scn_issued",
+       "quote": "Petitioner impugns order dated 26.12.2023, whereby the impugned Show Cause Notice dated 25.09.2023, proposing a demand of Rs.20,07,15,517.00 against the Petitioner has been disposed of and a demand including penalty has been raised against the Petitioner.",
+       "para": 1
+      },
+      {
+       "date": "2023-10-19",
+       "type": "reply_filed",
+       "quote": "Learned counsel for Petitioner submits that Petitioner had filed a detailed reply dated 19.10.2023, however, the impugned order dated 26.12.2023 does not take into consideration the reply submitted by the Petitioner and is a cryptic order.",
+       "para": 2
+      },
+      {
+       "date": "2023-12-26",
+       "type": "order_passed",
+       "quote": "Petitioner impugns order dated 26.12.2023, whereby the impugned Show Cause Notice dated 25.09.2023, proposing a demand of Rs.20,07,15,517.00 against the Petitioner has been disposed of and a demand including penalty has been raised against the Petitioner.",
+       "para": 1
+      }
+     ],
+     "financial_years": {
+      "value": null,
+      "quote": null,
+      "para": null
+     },
+     "notices": [
+      {
+       "date": {
+        "value": "2023-09-25",
+        "quote": "Petitioner impugns order dated 26.12.2023, whereby the impugned Show Cause Notice dated 25.09.2023, proposing a demand of Rs.20,07,15,517.00 against the Petitioner has been disposed of and a demand including penalty has been raised against the Petitioner.",
+        "para": 1
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "signed": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "summary_only": {
+        "value": null,
+        "quote": null,
+        "para": null
+       }
+      }
+     ],
+     "order": {
+      "date": {
+       "value": "2023-12-26",
+       "quote": "Petitioner impugns order dated 26.12.2023, whereby the impugned Show Cause Notice dated 25.09.2023, proposing a demand of Rs.20,07,15,517.00 against the Petitioner has been disposed of and a demand including penalty has been raised against the Petitioner.",
+       "para": 1
+      },
+      "signed": {
+       "value": null,
+       "quote": null,
+       "para": null
+      },
+      "service_mode": {
+       "value": null,
+       "quote": null,
+       "para": null
+      }
+     },
+     "provision": {
+      "value": "73",
+      "quote": "The order has been passed under Section 73 of the Central Goods and Services Tax Act, 2017 (hereinafter referred to as the Act).",
+      "para": 1
+     }
+    }
+   },
+   "notice_only": {
+    "cnr": "DLHC010171072024",
+    "view": "notice_only",
+    "as_of_date": "2023-09-26",
+    "record": {
+     "cnr": "DLHC010171072024",
+     "schema_version": "0.1",
+     "court": "Delhi",
+     "case_no": "W.P.(C)/4689/2024",
+     "decision_date": "2024-04-02",
+     "financial_years": {
+      "value": null,
+      "quote": null,
+      "para": null
+     },
+     "notices": [
+      {
+       "date": {
+        "value": "2023-09-25",
+        "quote": "Petitioner impugns order dated 26.12.2023, whereby the impugned Show Cause Notice dated 25.09.2023, proposing a demand of Rs.20,07,15,517.00 against the Petitioner has been disposed of and a demand including penalty has been raised against the Petitioner.",
+        "para": 1
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "signed": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "summary_only": {
+        "value": null,
+        "quote": null,
+        "para": null
+       }
+      }
+     ],
+     "provision": {
+      "value": "73",
+      "quote": "The order has been passed under Section 73 of the Central Goods and Services Tax Act, 2017 (hereinafter referred to as the Act).",
+      "para": 1
+     }
+    }
+   }
+  },
+  "court_findings": [
+   {
+    "type": "reply_not_considered",
+    "finding": "defect_found",
+    "quote": "Proper Officer had to at least consider the reply on merits and then form an opinion.",
+    "para": 5
+   },
+   {
+    "type": "non_speaking_order",
+    "finding": "defect_found",
+    "quote": "He merely held that the reply is incomplete, not clear and unsatisfactory which ex-facie shows that Proper Officer has not applied his mind to the reply submitted by the petitioner.",
+    "para": 5
+   },
+   {
+    "type": "extension_notification_validity",
+    "finding": "not_decided",
+    "quote": "The challenge to Notification No. 9 of 2023 with regard to the initial extension of time is left open.",
+    "para": 10
+   }
+  ],
+  "outcome": {
+   "disposition": "disposed",
+   "remanded": true,
+   "quote": "Accordingly, the impugned order dated 26.12.2023 is set aside and the matter is remitted to the Proper Officer for re-adjudication.",
+   "para": 7
+  },
+  "recorded_run": {
+   "system": "NoticeCheck + gemini-3.5-flash-lite (research run nc_gemini_s1)",
+   "output": {
+    "cnr": "DLHC010171072024",
+    "view": "full_record",
+    "findings": [
+     {
+      "type": "hearing_75_4",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(4)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.hearing_date_given",
+       "notices.0.hearing_date",
+       "hearing events"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "adjournment_75_5",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(5)",
+      "evidence": [],
+      "missing_facts": [
+       "adjournment requests"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "reply_not_considered",
+      "verdict": "defect",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "model",
+        "quote": "It merely states that “On the basis of reply uploaded by the taxpayer, it has been observed that the same is incomplete, not duly supported by adequate documents and unable to clarify the issue."
+       },
+       {
+        "source": "statute",
+        "ref": "CGST Act s.75(6)",
+        "quote": "(6) The proper officer, in his order, shall set out the relevant facts and the basis of his decision."
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 1
+     },
+     {
+      "type": "non_speaking_order",
+      "verdict": "defect",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [
+       {
+        "source": "record",
+        "ref": "model",
+        "quote": "Learned counsel for Petitioner submits that Petitioner had filed a detailed reply dated 19.10.2023, however, the impugned order dated 26.12.2023 does not take into consideration the reply submitted by the Petitioner and is a cryptic order."
+       },
+       {
+        "source": "record",
+        "ref": "model",
+        "quote": "It merely states that “On the basis of reply uploaded by the taxpayer, it has been observed that the same is incomplete, not duly supported by adequate documents and unable to clarify the issue."
+       },
+       {
+        "source": "statute",
+        "ref": "CGST Act s.75(6)",
+        "quote": "(6) The proper officer, in his order, shall set out the relevant facts and the basis of his decision."
+       }
+      ],
+      "missing_facts": [],
+      "confidence": 1
+     },
+     {
+      "type": "demand_beyond_scn",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(7)",
+      "evidence": [],
+      "missing_facts": [
+       "The record does not state the exact amount of tax, interest, and penalty demanded in the final order to compare it with the amount and grounds specified in the Show Cause Notice."
+      ],
+      "confidence": 1
+     },
+     {
+      "type": "service_169",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.169(1)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.service_mode",
+       "order.service_mode"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "signature",
+      "verdict": "cant_tell",
+      "provision": "CGST Rules r.26(3)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.signed",
+       "order.signed"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "summary_only",
+      "verdict": "cant_tell",
+      "provision": "CGST Rules r.142(1)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.summary_only"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "limitation",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.73(10)",
+      "evidence": [],
+      "missing_facts": [
+       "financial_years"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "extension_notification_validity",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.168A",
+      "evidence": [],
+      "missing_facts": [
+       "provision",
+       "financial_years",
+       "order.date"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "consolidated_scn",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.73(1)",
+      "evidence": [],
+      "missing_facts": [
+       "financial_years"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "section_74_ingredients",
+      "verdict": "no_defect",
+      "provision": "CGST Act s.74(1)",
+      "evidence": [],
+      "missing_facts": [],
+      "confidence": 0.8,
+      "note": "does not apply: not 74"
+     },
+     {
+      "type": "other_procedural",
+      "verdict": "cant_tell",
+      "provision": null,
+      "evidence": [],
+      "missing_facts": [
+       "The record does not state any other clear breach of GST procedure apart from those already checked."
+      ],
+      "confidence": 1
+     }
+    ],
+    "handoff": {
+     "escalate": true,
+     "reasons": [
+      "unclear"
+     ]
+    },
+    "actions": [],
+    "missing_facts_asked": [
+     "Financial year(s) to which the show cause notice dated 25.09.2023 and the demand of Rs.20,07,15,517.00 relate.",
+     "Whether an opportunity of personal hearing was granted to the Petitioner before the issuance of the impugned order dated 26.12.2023."
+    ],
+    "usage": {
+     "calls": 2,
+     "tokens_in": 3122,
+     "tokens_out": 711,
+     "seconds": 10.75
+    },
+    "system": "noticecheck_v1",
+    "run_id": "nc_gemini_s1",
+    "trace_file": "runs/nc_gemini_s1/traces/DLHC010171072024.jsonl"
+   },
+   "trace": [
+    {
+     "step": 1,
+     "stage": "plan",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 1620,
+     "tokens_out": 306,
+     "seconds": 5.37,
+     "error": null
+    },
+    {
+     "step": 2,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(4)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(4)', 'text': '(4) An opportunity of hearing shall be granted where a request is received in writing from the person chargeable with tax or penalty, or where any adverse decision",
+     "seconds": 0.002
+    },
+    {
+     "step": 3,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(6)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(6)', 'text': '(6) The proper officer, in his order, shall set out the relevant facts and the basis of his decision.', 'heading': 'General provisions relating to determination of",
+     "seconds": 0.001
+    },
+    {
+     "step": 4,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.73(10)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.73(10)', 'text': '(10) The proper officer shall issue the order under sub-section (9) within three years from the due date for furnishing of annual return for the financial year to",
+     "seconds": 0.001
+    },
+    {
+     "step": 5,
+     "stage": "precondition_check",
+     "defect": "hearing_75_4",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 6,
+     "stage": "precondition_check",
+     "defect": "adjournment_75_5",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 7,
+     "stage": "precondition_check",
+     "defect": "service_169",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 8,
+     "stage": "precondition_check",
+     "defect": "signature",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 9,
+     "stage": "precondition_check",
+     "defect": "summary_only",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 10,
+     "stage": "precondition_check",
+     "defect": "limitation",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 11,
+     "stage": "precondition_check",
+     "defect": "extension_notification_validity",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 12,
+     "stage": "precondition_check",
+     "defect": "consolidated_scn",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 13,
+     "stage": "precondition_check",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(7)"
+     },
+     "by": "code",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(7)', 'text': '(7) The amount of tax, interest and penalty demanded in the order shall not be in excess of the amount specified in the notice and no demand shall be confirmed on ",
+     "seconds": 0.001
+    },
+    {
+     "step": 14,
+     "stage": "precondition_check",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 1502,
+     "tokens_out": 405,
+     "seconds": 5.38,
+     "error": null
+    },
+    {
+     "step": 15,
+     "stage": "handoff",
+     "ok": true,
+     "output_summary": "unclear"
+    }
+   ]
+  }
+ },
+ {
+  "id": "HCMD010761392025",
+  "court": "Madras",
+  "case_no": "WP(MD)/18331/2025",
+  "decision_date": "2025-07-04",
+  "inputs": {
+   "full_record": {
+    "cnr": "HCMD010761392025",
+    "view": "full_record",
+    "as_of_date": "2023-06-17",
+    "record": {
+     "cnr": "HCMD010761392025",
+     "schema_version": "0.1",
+     "court": "Madras",
+     "case_no": "WP(MD)/18331/2025",
+     "decision_date": "2025-07-04",
+     "document_contents": [],
+     "events": [
+      {
+       "date": "2022-09-14",
+       "type": "scn_issued",
+       "quote": "It appears that the petitioner was issued with a notice, dated 14.09.2022 in Form GST DRC 01",
+       "para": 2
+      },
+      {
+       "date": null,
+       "type": "reply_filed",
+       "quote": "which was also replied by the petitioner through his Charted Accountant.",
+       "para": 2
+      },
+      {
+       "date": "2023-06-16",
+       "type": "order_passed",
+       "quote": "These aspects have not been considered while passing the impugned order, dated 16.06.2023, in which a sum of Rs.16,40,742/- has been demanded and at the same time a sum of Rs.1,82,988/- was appropriated.",
+       "para": 2
+      }
+     ],
+     "financial_years": {
+      "value": null,
+      "quote": null,
+      "para": null
+     },
+     "notices": [
+      {
+       "date": {
+        "value": "2022-09-14",
+        "quote": "It appears that the petitioner was issued with a notice, dated 14.09.2022 in Form GST DRC 01",
+        "para": 2
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "signed": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "summary_only": {
+        "value": null,
+        "quote": null,
+        "para": null
+       }
+      }
+     ],
+     "order": {
+      "date": {
+       "value": "2023-06-16",
+       "quote": "impugned order, dated 16.06.2023",
+       "para": 2
+      },
+      "signed": {
+       "value": null,
+       "quote": null,
+       "para": null
+      },
+      "service_mode": {
+       "value": null,
+       "quote": null,
+       "para": null
+      }
+     },
+     "provision": {
+      "value": null,
+      "quote": null,
+      "para": null
+     }
+    }
+   },
+   "notice_only": {
+    "cnr": "HCMD010761392025",
+    "view": "notice_only",
+    "as_of_date": "2022-09-15",
+    "record": {
+     "cnr": "HCMD010761392025",
+     "schema_version": "0.1",
+     "court": "Madras",
+     "case_no": "WP(MD)/18331/2025",
+     "decision_date": "2025-07-04",
+     "financial_years": {
+      "value": null,
+      "quote": null,
+      "para": null
+     },
+     "notices": [
+      {
+       "date": {
+        "value": "2022-09-14",
+        "quote": "It appears that the petitioner was issued with a notice, dated 14.09.2022 in Form GST DRC 01",
+        "para": 2
+       },
+       "reply_due": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date_given": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "hearing_date": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "service_mode": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "signed": {
+        "value": null,
+        "quote": null,
+        "para": null
+       },
+       "summary_only": {
+        "value": null,
+        "quote": null,
+        "para": null
+       }
+      }
+     ],
+     "provision": {
+      "value": null,
+      "quote": null,
+      "para": null
+     }
+    }
+   }
+  },
+  "court_findings": [
+   {
+    "type": "reply_not_considered",
+    "finding": "not_decided",
+    "quote": "These aspects have not been considered while passing the impugned order, dated 16.06.2023, in which a sum of Rs.16,40,742/- has been demanded and at the same time a sum of Rs.1,82,988/- was appropriated.",
+    "para": 2
+   },
+   {
+    "type": "hearing_75_4",
+    "finding": "defect_found",
+    "quote": "Since the petitioner has not been heard while passing the final order and time was sought for by the petitioner’s Consultant, I am of the view that the case can be remitted back for the petitioner to participate in the proceedings.",
+    "para": 3
+   }
+  ],
+  "outcome": {
+   "disposition": "disposed",
+   "remanded": true,
+   "quote": "Accordingly, the impugned order, dated 16.06.2023 is set aside and the case shall be remitted back to the respondent.",
+   "para": 3
+  },
+  "recorded_run": {
+   "system": "NoticeCheck + gemini-3.5-flash-lite (research run nc_gemini_s1)",
+   "output": {
+    "cnr": "HCMD010761392025",
+    "view": "full_record",
+    "findings": [
+     {
+      "type": "hearing_75_4",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(4)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.hearing_date_given",
+       "notices.0.hearing_date",
+       "hearing events"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "adjournment_75_5",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(5)",
+      "evidence": [],
+      "missing_facts": [
+       "adjournment requests"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "reply_not_considered",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [],
+      "missing_facts": [
+       "order contents"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "non_speaking_order",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(6)",
+      "evidence": [],
+      "missing_facts": [
+       "order contents"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "demand_beyond_scn",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.75(7)",
+      "evidence": [],
+      "missing_facts": [
+       "notice grounds",
+       "order contents"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "service_169",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.169(1)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.service_mode",
+       "order.service_mode"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "signature",
+      "verdict": "cant_tell",
+      "provision": "CGST Rules r.26(3)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.signed",
+       "order.signed"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "summary_only",
+      "verdict": "cant_tell",
+      "provision": "CGST Rules r.142(1)",
+      "evidence": [],
+      "missing_facts": [
+       "notices.0.summary_only"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "limitation",
+      "verdict": "cant_tell",
+      "provision": null,
+      "evidence": [],
+      "missing_facts": [
+       "provision",
+       "financial_years"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "extension_notification_validity",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.168A",
+      "evidence": [],
+      "missing_facts": [
+       "provision",
+       "financial_years",
+       "order.date"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "consolidated_scn",
+      "verdict": "cant_tell",
+      "provision": null,
+      "evidence": [],
+      "missing_facts": [
+       "financial_years"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "section_74_ingredients",
+      "verdict": "cant_tell",
+      "provision": "CGST Act s.74(1)",
+      "evidence": [],
+      "missing_facts": [
+       "notice grounds"
+      ],
+      "confidence": 0.9
+     },
+     {
+      "type": "other_procedural",
+      "verdict": "cant_tell",
+      "provision": null,
+      "evidence": [],
+      "missing_facts": [
+       "The record does not provide sufficient details regarding other procedural aspects to determine any other clear breach of GST procedure."
+      ],
+      "confidence": 1.0
+     }
+    ],
+    "handoff": {
+     "escalate": true,
+     "reasons": [
+      "unclear",
+      "defect_free"
+     ]
+    },
+    "actions": [],
+    "missing_facts_asked": [
+     "Financial year or years to which the show cause notice dated 14.09.2022 relates",
+     "Whether the notice was issued under Section 73 or Section 74 of the CGST Act",
+     "Exact date on which the petitioner filed the reply through their Chartered Accountant",
+     "Whether an opportunity of personal hearing was requested by the petitioner and whether such opportunity was granted before passing the impugned order"
+    ],
+    "usage": {
+     "calls": 2,
+     "tokens_in": 2127,
+     "tokens_out": 451,
+     "seconds": 10.0
+    },
+    "system": "noticecheck_v1",
+    "run_id": "nc_gemini_s1",
+    "trace_file": "runs/nc_gemini_s1/traces/HCMD010761392025.jsonl"
+   },
+   "trace": [
+    {
+     "step": 1,
+     "stage": "plan",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 1198,
+     "tokens_out": 385,
+     "seconds": 5.45,
+     "error": null
+    },
+    {
+     "step": 2,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(4)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(4)', 'text': '(4) An opportunity of hearing shall be granted where a request is received in writing from the person chargeable with tax or penalty, or where any adverse decision",
+     "seconds": 0.002
+    },
+    {
+     "step": 3,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.75(6)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.75(6)', 'text': '(6) The proper officer, in his order, shall set out the relevant facts and the basis of his decision.', 'heading': 'General provisions relating to determination of",
+     "seconds": 0.002
+    },
+    {
+     "step": 4,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.73(10)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.73(10)', 'text': '(10) The proper officer shall issue the order under sub-section (9) within three years from the due date for furnishing of annual return for the financial year to",
+     "seconds": 0.002
+    },
+    {
+     "step": 5,
+     "stage": "plan",
+     "tool": "statute_lookup",
+     "args": {
+      "ref": "CGST Act s.74(10)"
+     },
+     "by": "model",
+     "ok": true,
+     "output_summary": "{'ref': 'CGST Act s.74(10)', 'text': '(10) The proper officer shall issue the order under sub-section (9) within a period of five years from the due date for furnishing of annual return for the financ",
+     "seconds": 0.001
+    },
+    {
+     "step": 6,
+     "stage": "precondition_check",
+     "defect": "hearing_75_4",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 7,
+     "stage": "precondition_check",
+     "defect": "adjournment_75_5",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 8,
+     "stage": "precondition_check",
+     "defect": "service_169",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 9,
+     "stage": "precondition_check",
+     "defect": "signature",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 10,
+     "stage": "precondition_check",
+     "defect": "summary_only",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 11,
+     "stage": "precondition_check",
+     "defect": "limitation",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 12,
+     "stage": "precondition_check",
+     "defect": "extension_notification_validity",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 13,
+     "stage": "precondition_check",
+     "defect": "consolidated_scn",
+     "tool": null,
+     "by": "rule",
+     "ok": true,
+     "output_summary": "cant_tell"
+    },
+    {
+     "step": 14,
+     "stage": "precondition_check",
+     "tool": null,
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "tokens_in": 929,
+     "tokens_out": 66,
+     "seconds": 4.55,
+     "error": null
+    },
+    {
+     "step": 15,
+     "stage": "handoff",
+     "ok": true,
+     "output_summary": "unclear,defect_free"
+    }
+   ]
+  }
+ }
+]
