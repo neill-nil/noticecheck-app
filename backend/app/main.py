@@ -17,6 +17,7 @@ import asyncio
 import json
 import logging
 import os
+import threading
 import time
 import uuid
 from contextlib import asynccontextmanager
@@ -53,12 +54,19 @@ MAX_FILES, MAX_FILE_BYTES = 6, 5 * 1024 * 1024
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     await asyncio.to_thread(services.start, get_settings())  # Redis + Postgres, or local stand-ins
-    # Build the search indexes once at startup, so the first user does not wait for them.
+    # Build the search indexes in the background: the site starts answering at once (a cold start shows the
+    # page a few seconds sooner), and the indexes are normally ready before anyone runs a check.
+    threading.Thread(target=warm_indexes, name="warm-indexes", daemon=True).start()
+    yield
+
+
+def warm_indexes():
     from engine.tools.caselaw import _index as caselaw_index
     from engine.tools.statute import statute_search
-    await asyncio.to_thread(caselaw_index)
-    await asyncio.to_thread(statute_search, "show cause notice")
-    yield
+    started = time.time()
+    caselaw_index()
+    statute_search("show cause notice")
+    logging.getLogger("app").info("search indexes ready in %.1fs", time.time() - started)
 
 
 app = FastAPI(title="NoticeCheck API", version="0.1.0", lifespan=lifespan,
@@ -235,6 +243,17 @@ async def check_stream(req: CheckRequest, user: User = Depends(check_quota), set
 STATIC = Path(os.environ.get("NC_STATIC_DIR", Path(__file__).resolve().parents[2] / "frontend" / "dist")).resolve()
 if (STATIC / "index.html").is_file():
     app.mount("/assets", StaticFiles(directory=STATIC / "assets"), name="assets")
+
+    @app.middleware("http")
+    async def cache_headers(request, call_next):
+        """Built files have a content hash in their name, so browsers may keep them for a year; the page itself
+        must always be re-checked so a new deploy shows up at once."""
+        response = await call_next(request)
+        if request.url.path.startswith("/assets/"):
+            response.headers["Cache-Control"] = "public, max-age=31536000, immutable"
+        elif not request.url.path.startswith("/api/"):
+            response.headers.setdefault("Cache-Control", "no-cache")
+        return response
 
     @app.get("/{path:path}", include_in_schema=False)
     def spa(path: str):

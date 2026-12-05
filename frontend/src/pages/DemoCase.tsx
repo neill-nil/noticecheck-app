@@ -1,3 +1,4 @@
+import { useTitle } from '../title'
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { api, streamCheck, type CheckResult, type DemoCase as Demo, type Step } from '../api'
@@ -17,6 +18,7 @@ export default function DemoCase() {
   const [steps, setSteps] = useState<Step[]>([])
   const [running, setRunning] = useState(false)
   const abort = useRef<AbortController | null>(null)
+  useTitle(demo ? `${demo.case_no} (${demo.court} HC)` : 'Court case')
 
   useEffect(() => { api.demo(id).then(setDemo).catch((e) => setError(e.message)) }, [id])
   useEffect(() => () => abort.current?.abort(), [])

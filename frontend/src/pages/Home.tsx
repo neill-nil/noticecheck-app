@@ -1,7 +1,9 @@
+import { useTitle } from '../title'
 import { Link } from 'react-router-dom'
 import { DEFECTS } from '../labels'
 
 export default function Home() {
+  useTitle()
   return (
     <div>
       <section className="max-w-3xl py-6">

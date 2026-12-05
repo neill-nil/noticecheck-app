@@ -1,3 +1,4 @@
+import { useTitle } from '../title'
 import { useEffect, useRef, useState } from 'react'
 import { api, streamCheck, type CaseRecord, type CheckResult, type Sample, type Step, type View } from '../api'
 import FactsForm, { emptyRecord } from '../components/FactsForm'
@@ -21,6 +22,7 @@ function StepBar({ stage }: { stage: Stage }) {
 }
 
 export default function NewCheck() {
+  useTitle('Check a notice')
   const { user, ready } = useAuth()
   const { me, refresh } = useMe()
   const [stage, setStage] = useState<Stage>('documents')

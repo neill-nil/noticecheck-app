@@ -1,3 +1,4 @@
+import { useTitle } from '../title'
 import { useEffect, useState } from 'react'
 import { Bar, BarChart, CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { api, type Stats, type Summary } from '../api'
@@ -71,6 +72,7 @@ function EndpointRow({ name, s }: { name: string; s: Summary }) {
 }
 
 export default function Dashboard() {
+  useTitle('Dashboard')
   const { user, ready } = useAuth()
   const { me } = useMe()
   const [days, setDays] = useState(14)

@@ -1,3 +1,4 @@
+import { useTitle } from '../title'
 import { Link } from 'react-router-dom'
 
 const STEPS = [
@@ -10,6 +11,7 @@ const STEPS = [
 ]
 
 export default function About() {
+  useTitle('How it works')
   return (
     <div className="max-w-3xl">
       <h1 className="font-serif text-3xl font-bold">How it works</h1>

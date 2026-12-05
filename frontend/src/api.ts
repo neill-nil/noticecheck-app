@@ -62,13 +62,33 @@ async function authHeaders(): Promise<Record<string, string>> {
   return t ? { Authorization: `Bearer ${t}` } : {}
 }
 
-async function call<T>(path: string, init: RequestInit = {}): Promise<T> {
-  const res = await fetch(path, { ...init, headers: { ...(init.headers ?? {}), ...(await authHeaders()) } })
-  if (!res.ok) {
-    const body = await res.json().catch(() => null)
-    const detail = body?.detail
-    throw new Error(typeof detail === 'string' ? detail : Array.isArray(detail) ? detail.map((d) => d.msg).join('; ') : `Request failed (${res.status})`)
+/** fetch, with a plain message when the server cannot be reached at all (offline, DNS, server down). */
+async function send(path: string, init: RequestInit): Promise<Response> {
+  try {
+    return await fetch(path, init)
+  } catch (e) {
+    if ((e as Error).name === 'AbortError') throw e
+    throw new Error("Can't reach NoticeCheck right now. Check your internet connection and try again.")
   }
+}
+
+/** A readable message for a failed response: the API's own message when it sent one, else a plain one by status. */
+async function failure(res: Response): Promise<Error> {
+  const body = await res.json().catch(() => null)
+  const d = body?.detail
+  if (typeof d === 'string') return new Error(d)
+  if (Array.isArray(d)) {
+    return new Error('Some details are not in the expected form: ' +
+      d.map((x: { loc?: string[]; msg: string }) => `${x.loc?.slice(-2).join('.') ?? ''}: ${x.msg}`).join('; '))
+  }
+  if (res.status === 429) return new Error('The site is busy right now. Please try again in a minute.')
+  if (res.status >= 500) return new Error(`Something went wrong on our side (error ${res.status}). Please try again in a minute.`)
+  return new Error(`The request failed (error ${res.status}).`)
+}
+
+async function call<T>(path: string, init: RequestInit = {}): Promise<T> {
+  const res = await send(path, { ...init, headers: { ...(init.headers ?? {}), ...(await authHeaders()) } })
+  if (!res.ok) throw await failure(res)
   return res.json()
 }
 
@@ -94,18 +114,21 @@ export async function streamCheck(
   onStep: (s: Step) => void,
   signal?: AbortSignal,
 ): Promise<CheckResult> {
-  const res = await fetch('/api/check/stream', {
+  const res = await send('/api/check/stream', {
     method: 'POST', headers: { 'Content-Type': 'application/json', ...(await authHeaders()) }, body: JSON.stringify(body), signal,
   })
-  if (!res.ok || !res.body) {
-    const b = await res.json().catch(() => null)
-    const d = b?.detail
-    throw new Error(typeof d === 'string' ? d : Array.isArray(d) ? d.map((x) => `${x.loc?.slice(-2).join('.')}: ${x.msg}`).join('; ') : `Request failed (${res.status})`)
-  }
+  if (!res.ok || !res.body) throw await failure(res)
   const reader = res.body.pipeThrough(new TextDecoderStream()).getReader()
   let buffer = ''
   for (;;) {
-    const { value, done } = await reader.read()
+    let chunk: ReadableStreamReadResult<string>
+    try {
+      chunk = await reader.read()
+    } catch (e) {
+      if ((e as Error).name === 'AbortError') throw e
+      throw new Error('The connection dropped before the check finished. Please try again.')
+    }
+    const { value, done } = chunk
     if (done) break
     buffer += value
     let cut

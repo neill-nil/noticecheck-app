@@ -1,9 +1,11 @@
+import { useTitle } from '../title'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { api, type DemoSummary } from '../api'
 import { DEFECTS } from '../labels'
 
 export default function Demos() {
+  useTitle('Court cases')
   const [cases, setCases] = useState<DemoSummary[] | null>(null)
   const [error, setError] = useState<string | null>(null)
   useEffect(() => { api.demos().then(setCases).catch((e) => setError(e.message)) }, [])
