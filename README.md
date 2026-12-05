@@ -33,6 +33,21 @@ docker run --env-file .env -p 8080:8080 noticecheck        # then open http://lo
 Without `REDIS_URL` / `DATABASE_URL` (or when they cannot be reached) the app falls back to in-memory rate limits,
 a disk cache and a local SQLite request log, and `/api/health` reports which is in use.
 
+## CI, eval gate and deploy
+Every push and pull request runs `.github/workflows/ci.yml`:
+1. **test**: backend tests and a type-checked build of the site.
+2. **eval**: the checker runs on 30 held-out High Court cases (`backend/eval/`) and is scored against what
+   the courts decided. It fails if F1 or precision falls more than a noise margin below the research
+   baseline (`gate.json`; three runs of the same system scored F1 0.45 to 0.62 on these cases, so smaller
+   drops can be chance). Model answers are cached between runs, so an unchanged pipeline makes no calls.
+   Run it locally with `cd backend && .venv/bin/python -m eval.run_eval`.
+3. **deploy** (pushes to main only): builds the container, pushes it to Artifact Registry and deploys it to
+   Cloud Run (scale to zero, at most one instance), then calls `/api/health`. GitHub signs in to Google
+   through Workload Identity Federation, so no Google key is stored in GitHub; the app's keys live in
+   Secret Manager.
+
+One-time Google Cloud setup: `deploy/setup.sh` (reads `.env`, never prints a key).
+
 ## Layout
 | Path | What |
 |---|---|
@@ -40,7 +55,9 @@ a disk cache and a local SQLite request log, and `/api/health` reports which is 
 | `backend/app/` | FastAPI app: endpoints and live progress (SSE), Firebase token checks (`auth.py`), rate limits (`limits.py`), Redis/Postgres connections (`services.py`), request log and dashboard numbers (`db.py`) |
 | `backend/data/` | Statute corpus, case-law paragraphs, record schema, demo cases, synthetic sample proceedings |
 | `frontend/` | React + TypeScript site (Vite, Tailwind): new check, live progress, report, court-case gallery |
+| `backend/eval/` | Eval gate: 30 court cases, scorer, baseline and noise margin |
 | `Dockerfile` | Container image for Cloud Run |
+| `deploy/setup.sh`, `.github/workflows/ci.yml` | Google Cloud setup; CI and deploy |
 
 ## Data
 Case-law paragraphs and demo cases come from Indian High Court judgments published in the eCourts dataset

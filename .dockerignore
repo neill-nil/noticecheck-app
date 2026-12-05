@@ -6,3 +6,7 @@
 **/node_modules
 backend/tests
 frontend/dist
+.nc-work
+.github
+deploy
+backend/eval
