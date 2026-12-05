@@ -138,8 +138,8 @@ export default function Dashboard() {
                 <YAxis tick={AXIS} axisLine={false} tickLine={false} unit="s" />
                 <Tooltip cursor={{ stroke: '#6b675f', strokeWidth: 1 }} content={<Tip unit={(v) => fmt.sec(v)} />} />
                 <Legend iconType="plainline" wrapperStyle={{ fontSize: 12 }} />
+                <Line dataKey="p95_seconds" name="p95" stroke={SERIES_2} strokeWidth={2} dot={{ r: 6 }} connectNulls />
                 <Line dataKey="p50_seconds" name="median (p50)" stroke={SERIES_1} strokeWidth={2} dot={{ r: 4 }} connectNulls />
-                <Line dataKey="p95_seconds" name="p95" stroke={SERIES_2} strokeWidth={2} dot={{ r: 4 }} connectNulls />
               </LineChart>
             </ResponsiveContainer>
           </ChartCard>
@@ -149,7 +149,7 @@ export default function Dashboard() {
               <BarChart data={daily} margin={{ top: 4, right: 8, left: 0, bottom: 0 }}>
                 <CartesianGrid vertical={false} stroke={GRID} />
                 <XAxis dataKey="date" tickFormatter={fmt.day} tick={AXIS} axisLine={false} tickLine={false} minTickGap={16} />
-                <YAxis tick={AXIS} axisLine={false} tickLine={false} tickFormatter={(v) => (v >= 1000 ? `${Math.round(v / 1000)}k` : String(v))} />
+                <YAxis tick={AXIS} axisLine={false} tickLine={false} tickFormatter={(v) => (v >= 1000 ? `${+(v / 1000).toFixed(1)}k` : String(v))} />
                 <Tooltip cursor={{ fill: 'rgba(28,27,25,0.05)' }} content={<Tip unit={fmt.int} />} />
                 <Bar dataKey="tokens" name="tokens" fill={SERIES_1} radius={[4, 4, 0, 0]} maxBarSize={18} />
               </BarChart>
