@@ -3,10 +3,14 @@ import { Link, useParams } from 'react-router-dom'
 import { api, streamCheck, type CheckResult, type DemoCase as Demo, type Step } from '../api'
 import Progress from '../components/Progress'
 import Report from '../components/Report'
+import { useAuth } from '../auth'
+import { useMe } from '../me'
 import { COURT_FINDING, DEFECTS, EVENT_TYPES } from '../labels'
 
 export default function DemoCase() {
   const { id = '' } = useParams()
+  const { user, signIn } = useAuth()
+  const { refresh } = useMe()
   const [demo, setDemo] = useState<Demo | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [live, setLive] = useState<CheckResult | null>(null)
@@ -17,8 +21,7 @@ export default function DemoCase() {
   useEffect(() => { api.demo(id).then(setDemo).catch((e) => setError(e.message)) }, [id])
   useEffect(() => () => abort.current?.abort(), [])
 
-  if (error) return <p className="text-defect">{error}</p>
-  if (!demo) return <p className="text-muted">Loading…</p>
+  if (!demo) return <p className={error ? 'text-defect' : 'text-muted'}>{error ?? 'Loading…'}</p>
 
   const court = Object.fromEntries(demo.court_findings.map((f) => [f.type, f.finding]))
   const recorded: CheckResult = { ...demo.recorded_run.output, id: demo.id, model: 'gemini-3.5-flash-lite' }
@@ -30,7 +33,7 @@ export default function DemoCase() {
     try {
       setLive(await streamCheck({ record: input.record, view: 'full_record', as_of_date: input.as_of_date },
         (s) => setSteps((p) => [...p, s]), abort.current.signal))
-    } catch (e) { setError((e as Error).message) } finally { setRunning(false) }
+    } catch (e) { setError((e as Error).message) } finally { setRunning(false); refresh() }
   }
 
   return (
@@ -48,8 +51,11 @@ export default function DemoCase() {
           <div className="flex flex-wrap items-center gap-3">
             <h2 className="font-serif text-2xl font-semibold">{live ? 'Live run' : 'NoticeCheck report'}</h2>
             <span className="text-xs text-muted">{live ? `just now, ${live.model}` : 'recorded during our evaluation'}</span>
-            <button className="btn ml-auto" disabled={running} onClick={runLive}>{running ? 'Running…' : 'Run it live now'}</button>
+            {user
+              ? <button className="btn ml-auto" disabled={running} onClick={runLive}>{running ? 'Running…' : 'Run it live now'}</button>
+              : <button className="btn-quiet ml-auto" onClick={() => signIn().catch(() => {})}>Sign in to run it live</button>}
           </div>
+          {error && <div className="mt-4 rounded border border-defect bg-defect-soft p-3 text-sm text-defect">{error}</div>}
           {(running || steps.length > 0) && <div className="mt-4"><Progress steps={steps} running={running} /></div>}
           <div className="mt-4"><Report result={live ?? recorded} court={court} /></div>
         </div>

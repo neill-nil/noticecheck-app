@@ -5,9 +5,11 @@
   GET  /api/demo                the demo gallery: High Court cases with the court's findings
   GET  /api/demo/{id}           one demo case: inputs, court findings and a recorded run
   GET  /api/samples             synthetic sample proceedings to try the app with
-  POST /api/extract             PDFs or pasted text -> a draft facts record for the user to confirm
-  POST /api/check               run a check and return the report (JSON)
-  POST /api/check/stream        run a check and stream each pipeline step as it happens (Server-Sent Events)
+  GET  /api/me                  the signed-in user, admin flag and today's remaining checks       [sign-in]
+  POST /api/extract             PDFs or pasted text -> a draft facts record for the user to confirm [sign-in]
+  POST /api/check               run a check and return the report (JSON)                            [sign-in]
+  POST /api/check/stream        run a check, streaming each pipeline step (Server-Sent Events)      [sign-in]
+  GET  /api/admin/stats         request log summary for the dashboard                               [admin]
 
 Interactive docs (generated from the code): /docs
 """
@@ -15,22 +17,28 @@ import asyncio
 import json
 import logging
 import os
+import time
 import uuid
 from contextlib import asynccontextmanager
 from datetime import date
 from pathlib import Path
 
-from fastapi import Depends, FastAPI, File, Form, HTTPException, UploadFile
+from fastapi import Depends, FastAPI, File, Form, HTTPException, Query, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
+from app import db
 from app import extract as extractor
+from app.auth import User, admin_user, current_user
+from app.limits import check_quota, extract_quota, remaining
 from app.schemas import DATA, CheckRequest, CheckResult
+from app.services import services
 from app.settings import Settings, get_settings
 from engine.common.llm import BACKENDS
 from engine.noticecheck.pipeline import run_case
 
+logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("noticecheck")
 DEMO = {c["id"]: c for c in json.loads((DATA / "demo_cases.json").read_text(encoding="utf-8"))}
 SAMPLES = [
@@ -44,6 +52,7 @@ MAX_FILES, MAX_FILE_BYTES = 6, 5 * 1024 * 1024
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    await asyncio.to_thread(services.start, get_settings())  # Redis + Postgres, or local stand-ins
     # Build the search indexes once at startup, so the first user does not wait for them.
     from engine.tools.caselaw import _index as caselaw_index
     from engine.tools.statute import statute_search
@@ -75,9 +84,19 @@ def to_result(out: dict, settings: Settings) -> dict:
             "missing_facts_asked": out["missing_facts_asked"], "usage": out["usage"], "model": model_name(settings)}
 
 
+def log_check(user: User, out: dict | None, started: float, settings: Settings, error: str | None = None):
+    u = (out or {}).get("usage", {})
+    db.record(user_id=user.uid, endpoint="check", status="error" if error else "ok", model=model_name(settings),
+              view=(out or {}).get("view"), llm_calls=u.get("calls", 0), cached_calls=u.get("cached_calls", 0),
+              tokens_in=u.get("tokens_in", 0), tokens_out=u.get("tokens_out", 0),
+              seconds=round(time.time() - started, 2), error=error,
+              defects=sum(f["verdict"] == "defect" for f in out["findings"]) if out else None,
+              escalate=out["handoff"]["escalate"] if out else None)
+
+
 @app.get("/api/health")
 def health():
-    return {"ok": True}
+    return {"ok": True, "redis": services.redis_ok, "postgres": services.db_ok}
 
 
 @app.get("/api/meta")
@@ -99,6 +118,17 @@ def demo_case(case_id: str):
     return DEMO[case_id]
 
 
+@app.get("/api/me")
+def me(user: User = Depends(current_user), settings: Settings = Depends(get_settings)):
+    return {**user.model_dump(), "limits": remaining(user, settings)}
+
+
+@app.get("/api/admin/stats")
+def admin_stats(days: int = Query(14, ge=1, le=90), _: User = Depends(admin_user),
+                settings: Settings = Depends(get_settings)):
+    return db.stats(services.engine, days, settings.price_in_per_m, settings.price_out_per_m)
+
+
 @app.get("/api/samples")
 def samples():
     return SAMPLES
@@ -106,7 +136,7 @@ def samples():
 
 @app.post("/api/extract")
 def extract(files: list[UploadFile] = File(default=[]), text: str = Form(""),
-            settings: Settings = Depends(get_settings)):
+            user: User = Depends(extract_quota), settings: Settings = Depends(get_settings)):
     """Multipart form: up to 6 PDF or .txt files and/or pasted text."""
     if len(files) > MAX_FILES:
         raise HTTPException(400, f"At most {MAX_FILES} files at a time.")
@@ -133,29 +163,40 @@ def extract(files: list[UploadFile] = File(default=[]), text: str = Form(""),
         docs.append(("pasted text", text))
     if not docs:
         raise HTTPException(400, "Upload a document or paste its text.")
+    started = time.time()
+    entry = {"user_id": user.uid, "endpoint": "extract", "model": model_name(settings)}
     try:
-        return extractor.extract(docs, settings.nc_backend, settings.nc_model or None)
+        result = extractor.extract(docs, settings.nc_backend, settings.nc_model or None)
     except ValueError as e:
         raise HTTPException(400, str(e)) from None
-    except Exception:
+    except Exception as e:
         log.exception("extraction failed")
+        db.record(**entry, status="error", seconds=round(time.time() - started, 2), error=type(e).__name__)
         raise HTTPException(502, "Reading the documents failed; please try again shortly.") from None
+    u, cached = result["usage"], result["cached"]
+    db.record(**entry, status="ok", view=result["view"], llm_calls=0 if cached else 1, cached_calls=int(cached),
+              tokens_in=0 if cached else u["tokens_in"], tokens_out=0 if cached else u["tokens_out"],
+              seconds=round(time.time() - started, 2))
+    return result
 
 
 @app.post("/api/check", response_model=CheckResult)
-def check(req: CheckRequest, settings: Settings = Depends(get_settings)):
+def check(req: CheckRequest, user: User = Depends(check_quota), settings: Settings = Depends(get_settings)):
     # A plain `def` endpoint: FastAPI runs it in a worker thread, so the slow model calls inside
     # do not block other requests.
+    started = time.time()
     try:
         out, _ = run_case(to_input(req), settings.pipeline_config())
-    except Exception:
+    except Exception as e:
         log.exception("check failed")
+        log_check(user, None, started, settings, error=type(e).__name__)
         raise HTTPException(502, "The model service failed; please try again shortly.") from None
+    log_check(user, out, started, settings)
     return to_result(out, settings)
 
 
 @app.post("/api/check/stream")
-async def check_stream(req: CheckRequest, settings: Settings = Depends(get_settings)):
+async def check_stream(req: CheckRequest, user: User = Depends(check_quota), settings: Settings = Depends(get_settings)):
     """Server-Sent Events: `step` events while the pipeline runs, then one `result` (or `error`) event."""
     loop = asyncio.get_running_loop()
     queue: asyncio.Queue = asyncio.Queue()
@@ -165,12 +206,16 @@ async def check_stream(req: CheckRequest, settings: Settings = Depends(get_setti
         loop.call_soon_threadsafe(queue.put_nowait, (kind, data))
 
     def work():
+        started = time.time()
         try:
             out, _ = run_case(inp, cfg, on_step=lambda step: emit("step", step))
-            emit("result", CheckResult(**to_result(out, settings)).model_dump())
-        except Exception:
+        except Exception as e:
             log.exception("check failed")
+            log_check(user, None, started, settings, error=type(e).__name__)
             emit("error", {"message": "The model service failed; please try again shortly."})
+            return
+        log_check(user, out, started, settings)
+        emit("result", CheckResult(**to_result(out, settings)).model_dump())
 
     loop.run_in_executor(None, work)
 

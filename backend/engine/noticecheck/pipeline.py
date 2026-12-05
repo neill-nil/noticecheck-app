@@ -57,7 +57,7 @@ class Run:
         self.inp, self.cfg, self.record = inp, {**DEFAULT, **cfg}, inp["record"]
         self.on_step = on_step  # web app: called with each trace step as it happens (live progress)
         self.trace, self.tools, self.step = [], [], 0
-        self.usage = {"calls": 0, "tokens_in": 0, "tokens_out": 0, "seconds": 0.0}
+        self.usage = {"calls": 0, "cached_calls": 0, "tokens_in": 0, "tokens_out": 0, "seconds": 0.0}
 
     def log(self, stage, **kw):
         self.step += 1
@@ -72,9 +72,12 @@ class Run:
         out = complete(cfg["backend"], [{"role": "user", "content": text}], json_schema=schema,
                        temperature=cfg["temperature"], seed=cfg["seed"], max_tokens=cfg["max_tokens"],
                        model=model, tag=f"noticecheck:{stage}")
-        for k in ("tokens_in", "tokens_out", "seconds"):
-            self.usage[k] += out[k]
-        self.usage["calls"] += 1
+        if out.get("cached"):  # answered from the cache: no model call, no tokens spent
+            self.usage["cached_calls"] += 1
+        else:
+            for k in ("tokens_in", "tokens_out", "seconds"):
+                self.usage[k] += out[k]
+            self.usage["calls"] += 1
         self.log(stage, tool=None, model=out["model"], ok=out["json"] is not None, tokens_in=out["tokens_in"],
                  tokens_out=out["tokens_out"], seconds=out["seconds"], error=out.get("error"))
         return out["json"]

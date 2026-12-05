@@ -3,6 +3,9 @@ import { api, streamCheck, type CaseRecord, type CheckResult, type Sample, type 
 import FactsForm, { emptyRecord } from '../components/FactsForm'
 import Progress from '../components/Progress'
 import Report from '../components/Report'
+import SignInCard from '../components/SignIn'
+import { useAuth } from '../auth'
+import { useMe } from '../me'
 
 type Stage = 'documents' | 'facts' | 'running' | 'report'
 const today = () => new Date().toISOString().slice(0, 10)
@@ -18,6 +21,8 @@ function StepBar({ stage }: { stage: Stage }) {
 }
 
 export default function NewCheck() {
+  const { user, ready } = useAuth()
+  const { me, refresh } = useMe()
   const [stage, setStage] = useState<Stage>('documents')
   const [files, setFiles] = useState<File[]>([])
   const [text, setText] = useState('')
@@ -40,7 +45,7 @@ export default function NewCheck() {
     try {
       const x = await api.extract(files, text)
       setRecord(x.record); setView(x.view); setUnverified(x.unverified); setStage('facts')
-    } catch (e) { setError((e as Error).message) } finally { setBusy(false) }
+    } catch (e) { setError((e as Error).message) } finally { setBusy(false); refresh() }
   }
 
   async function run() {
@@ -50,14 +55,20 @@ export default function NewCheck() {
     try {
       const r = await streamCheck({ record: clean, view, as_of_date: asOf }, (s) => setSteps((p) => [...p, s]), abort.current.signal)
       setResult(r); setStage('report')
-    } catch (e) { setError((e as Error).message); setStage('facts') }
+    } catch (e) { setError((e as Error).message); setStage('facts') } finally { refresh() }
   }
 
   return (
     <div className="mx-auto max-w-4xl">
       <h1 className="font-serif text-3xl font-bold">Check a notice</h1>
-      <p className="mt-1 text-muted">Upload the papers you have. Nothing is stored beyond this check.</p>
+      <p className="mt-1 text-muted">Upload the papers you have, confirm the facts, and get a section-by-section report.</p>
+      {ready && !user ? <div className="mt-6"><SignInCard what="check a notice" /></div> : <>
       <div className="mt-6"><StepBar stage={stage} /></div>
+      {me && (
+        <p className="mt-2 text-xs text-muted">
+          Today: {me.limits.extract.left} of {me.limits.extract.limit} document reads and {me.limits.check.left} of {me.limits.check.limit} checks left.
+        </p>
+      )}
       {error && <div className="mt-4 rounded border border-defect bg-defect-soft p-3 text-sm text-defect">{error}</div>}
 
       {stage === 'documents' && (
@@ -91,6 +102,11 @@ export default function NewCheck() {
             </button>
             <button className="text-sm text-muted underline hover:text-ink" onClick={() => setStage('facts')}>Fill in the facts by hand instead</button>
           </div>
+          <p className="text-xs text-muted">
+            Your documents are sent to Google's Gemini API to be read (free tier: Google may use them to improve its
+            models), so leave out anything you would not share. The site keeps no copy of your documents; the model's
+            answers are cached for 24 hours so a repeated check is instant, and only usage numbers are logged.
+          </p>
         </div>
       )}
 
@@ -131,6 +147,7 @@ export default function NewCheck() {
           </div>
         </div>
       )}
+      </>}
     </div>
   )
 }

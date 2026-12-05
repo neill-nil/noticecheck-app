@@ -21,8 +21,31 @@ class Settings(BaseSettings):
     nc_max_tool_calls: int = 8
     nc_max_tokens: int = 1500
 
+    # Sign-in: the Firebase project whose ID tokens are accepted; admins may open the dashboard.
+    firebase_project_id: str = ""
+    admin_emails: str = ""  # comma separated
+
+    # Shared state. Empty (or LOCAL_SERVICES=true) = local stand-ins: in-memory limits, disk cache, SQLite log.
+    redis_url: str = ""
+    database_url: str = ""
+    local_services: bool = False
+    cache_ttl_hours: int = 24  # model answers contain document text, so they are kept for a day only
+
+    # Rate limits (fixed windows). Daily caps keep the model's free tier from running out.
+    user_checks_per_day: int = 10
+    user_extracts_per_day: int = 10
+    user_requests_per_minute: int = 3
+    site_requests_per_day: int = 150
+
+    # Cost estimate on the dashboard, in US dollars per million tokens (paid-tier list prices; the free tier is $0).
+    price_in_per_m: float = 0.10
+    price_out_per_m: float = 0.40
+
     # Browser origins allowed to call the API during development (the Vite dev server).
     cors_origins: list[str] = ["http://localhost:5173"]
+
+    def admin_email_set(self) -> set[str]:
+        return {e.strip().lower() for e in self.admin_emails.split(",") if e.strip()}
 
     def pipeline_config(self) -> dict:
         """The research pipeline's configuration: every component on, as in the paper's full system."""

@@ -4,6 +4,8 @@ WORKDIR /app
 COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci
 COPY frontend/ .
+# The Firebase web settings are public (they ship to every browser) but are needed when the site is built.
+ARG VITE_FIREBASE_API_KEY VITE_FIREBASE_AUTH_DOMAIN VITE_FIREBASE_PROJECT_ID VITE_FIREBASE_APP_ID
 RUN npm run build
 
 # Stage 2: the runtime image. Python + the API + the built files; no Node, no source maps, no dev tools.

@@ -25,14 +25,19 @@ npm run dev
 ```
 Tests (offline, fake model): `cd backend && .venv/bin/python -m pytest -q tests`
 
-Production-like, one container: `docker build -t noticecheck . && docker run --env-file .env -p 8080:8080 noticecheck`,
-then open http://localhost:8080.
+Production-like, one container (the Firebase web settings are passed in at build time):
+```
+docker build $(grep '^VITE_' .env | sed 's/^/--build-arg /') -t noticecheck .
+docker run --env-file .env -p 8080:8080 noticecheck        # then open http://localhost:8080
+```
+Without `REDIS_URL` / `DATABASE_URL` (or when they cannot be reached) the app falls back to in-memory rate limits,
+a disk cache and a local SQLite request log, and `/api/health` reports which is in use.
 
 ## Layout
 | Path | What |
 |---|---|
 | `backend/engine/` | The research pipeline (plan → rule/model checks → verifier → hand-off) and its tools |
-| `backend/app/` | FastAPI app: settings, request/response models, endpoints, live progress (SSE) |
+| `backend/app/` | FastAPI app: endpoints and live progress (SSE), Firebase token checks (`auth.py`), rate limits (`limits.py`), Redis/Postgres connections (`services.py`), request log and dashboard numbers (`db.py`) |
 | `backend/data/` | Statute corpus, case-law paragraphs, record schema, demo cases, synthetic sample proceedings |
 | `frontend/` | React + TypeScript site (Vite, Tailwind): new check, live progress, report, court-case gallery |
 | `Dockerfile` | Container image for Cloud Run |

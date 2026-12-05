@@ -64,6 +64,7 @@ class Handoff(BaseModel):
 
 class Usage(BaseModel):
     calls: int
+    cached_calls: int = 0
     tokens_in: int
     tokens_out: int
     seconds: float

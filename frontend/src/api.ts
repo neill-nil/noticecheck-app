@@ -1,4 +1,5 @@
 // Typed client for the FastAPI backend. Types mirror backend/app/schemas.py.
+import { idToken } from './auth'
 import type { Verdict } from './labels'
 
 export type Fact<T> = { value: T | null; quote: string | null; para: number | null }
@@ -34,6 +35,19 @@ export type Step = {
 export type Paragraph = { n: number; doc: string; text: string }
 export type Extraction = { record: CaseRecord; paragraphs: Paragraph[]; unverified: string[]; view: View; model: string }
 export type Sample = { id: string; title: string; stage: View; text: string }
+export type Limits = Record<'check' | 'extract', { limit: number; left: number }>
+export type Me = { uid: string; email: string | null; name: string | null; is_admin: boolean; limits: Limits }
+export type Summary = {
+  requests: number; ok: number; errors: number; rate_limited: number; users: number; llm_calls: number
+  cached_calls: number; cache_hit_rate: number | null; tokens_in: number; tokens_out: number
+  est_cost_usd: number; p50_seconds: number | null; p95_seconds: number | null
+}
+export type Stats = {
+  days: number; prices: { in_per_m: number; out_per_m: number }; totals: Summary
+  by_endpoint: Record<'check' | 'extract', Summary>; daily: (Summary & { date: string })[]
+  recent: { time: string; user: string; endpoint: string; status: string; model: string | null; llm_calls: number
+    cached_calls: number; tokens: number; seconds: number; defects: number | null; escalate: boolean | null; error: string | null }[]
+}
 export type DemoSummary = { id: string; court: string; case_no: string; decision_date: string; court_found: string[]; disposition: string }
 export type DemoCase = {
   id: string; court: string; case_no: string; decision_date: string
@@ -43,8 +57,13 @@ export type DemoCase = {
   recorded_run: { system: string; output: CheckResult & { cnr: string }; trace: Step[] }
 }
 
-async function call<T>(path: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(path, init)
+async function authHeaders(): Promise<Record<string, string>> {
+  const t = await idToken()
+  return t ? { Authorization: `Bearer ${t}` } : {}
+}
+
+async function call<T>(path: string, init: RequestInit = {}): Promise<T> {
+  const res = await fetch(path, { ...init, headers: { ...(init.headers ?? {}), ...(await authHeaders()) } })
   if (!res.ok) {
     const body = await res.json().catch(() => null)
     const detail = body?.detail
@@ -55,6 +74,8 @@ async function call<T>(path: string, init?: RequestInit): Promise<T> {
 
 export const api = {
   meta: () => call<{ backend: string; model: string }>('/api/meta'),
+  me: () => call<Me>('/api/me'),
+  stats: (days: number) => call<Stats>(`/api/admin/stats?days=${days}`),
   demos: () => call<DemoSummary[]>('/api/demo'),
   demo: (id: string) => call<DemoCase>(`/api/demo/${id}`),
   samples: () => call<Sample[]>('/api/samples'),
@@ -74,7 +95,7 @@ export async function streamCheck(
   signal?: AbortSignal,
 ): Promise<CheckResult> {
   const res = await fetch('/api/check/stream', {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal,
+    method: 'POST', headers: { 'Content-Type': 'application/json', ...(await authHeaders()) }, body: JSON.stringify(body), signal,
   })
   if (!res.ok || !res.body) {
     const b = await res.json().catch(() => null)

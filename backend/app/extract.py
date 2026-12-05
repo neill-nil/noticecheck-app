@@ -137,4 +137,5 @@ def extract(docs: list[tuple[str, str]], backend: str, model: str | None) -> dic
     record = {"schema_version": "0.1", **out["json"]}
     return {"record": record, "paragraphs": paras, "unverified": unverified_quotes(out["json"], paras),
             "view": suggested_view(record),
-            "usage": {k: out[k] for k in ("tokens_in", "tokens_out", "seconds")}, "model": out["model"]}
+            "usage": {k: out[k] for k in ("tokens_in", "tokens_out", "seconds")}, "cached": bool(out.get("cached")),
+            "model": out["model"]}

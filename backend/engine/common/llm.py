@@ -63,6 +63,32 @@ BACKENDS = {
     },
 }
 
+class DiskCache:
+    """Model answers as JSON files, keyed by a hash of the whole request. ttl_seconds=0: keep forever."""
+
+    def __init__(self, folder: Path, ttl_seconds: int = 0):
+        self.folder, self.ttl = folder, ttl_seconds
+
+    def get(self, key: str) -> dict | None:
+        f = self.folder / f"{key}.json"
+        if not f.exists() or (self.ttl and time.time() - f.stat().st_mtime > self.ttl):
+            return None
+        return json.loads(f.read_text(encoding="utf-8"))
+
+    def set(self, key: str, value: dict) -> None:
+        self.folder.mkdir(parents=True, exist_ok=True)
+        (self.folder / f"{key}.json").write_text(json.dumps(value), encoding="utf-8")
+
+
+CACHE = DiskCache(CACHE_DIR)
+
+
+def set_cache(cache) -> None:
+    """Swap the cache (the web app puts it in Redis); any object with get(key) and set(key, value)."""
+    global CACHE
+    CACHE = cache
+
+
 _last_call = {}
 _lock = threading.Lock()
 
@@ -180,11 +206,10 @@ def complete(backend: str, messages: list, json_schema: dict | None = None, temp
                                 + json.dumps(json_schema))
     key = hashlib.sha256(json.dumps([backend, model, msgs, json_schema, temperature, seed, max_tokens],
                                     sort_keys=True).encode()).hexdigest()
-    cache_file = CACHE_DIR / f"{key}.json"
-    if use_cache and cache_file.exists():
-        out = json.loads(cache_file.read_text(encoding="utf-8"))
-        out["cached"] = True
-        return out
+    if use_cache:
+        hit = CACHE.get(key)
+        if hit is not None:
+            return {**hit, "cached": True}
 
     body = {"model": model, "messages": msgs, "temperature": temperature, "max_tokens": max_tokens}
     if backend == "local":
@@ -221,8 +246,7 @@ def complete(backend: str, messages: list, json_schema: dict | None = None, temp
     _log({"time": time.strftime("%Y-%m-%dT%H:%M:%S"), "backend": backend, "model": model, "tag": tag,
           "tokens_in": tokens_in, "tokens_out": tokens_out, "seconds": out["seconds"], "ok": not error})
     if not error:
-        CACHE_DIR.mkdir(parents=True, exist_ok=True)
-        cache_file.write_text(json.dumps(out), encoding="utf-8")
+        CACHE.set(key, out)
     return out
 
 
